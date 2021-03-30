@@ -1,7 +1,7 @@
 # Welcome to the group-09 wiki!
 ***
 
-## Milestones
+## [Milestones](https://github.com/DIT112-V21/group-09/milestones)
 1. [Frontend website](https://github.com/DIT112-V21/group-09/wiki/Front-end-website)
 2. [Communicating with the emulator](https://github.com/DIT112-V21/group-09/wiki/Communicating-with-the-emulator)
 3. [Retrieve emulator feedback](https://github.com/DIT112-V21/group-09/wiki/Retrieve-emulator-feedback)
