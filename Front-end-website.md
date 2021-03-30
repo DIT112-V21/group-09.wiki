@@ -4,6 +4,7 @@ Interactive website to provide front-end interface for SmartRover users to acces
 
 Functional Requirements:
 * The website can be compiled and launched with NPM packages
+* ...
 
 Non-functional requirements:
 * Users can deploy and access website with relative ease
