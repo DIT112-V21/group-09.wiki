@@ -1,4 +1,4 @@
-# Welcome to the group-09 wiki!
+# SmartRover wiki
 ***
 
 ## [Milestones](https://github.com/DIT112-V21/group-09/milestones)
