@@ -1,0 +1,1 @@
+Being able to send MQTT commands from the frontend website to the current SMCE-gd emulator and manually control the car.
