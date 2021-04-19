@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/DIT112-V21/group-09/master/frontendApp/assets/images/rover-logo.png){:height="121px" width="480px"}
+
 # SmartRover wiki
 ***
 
