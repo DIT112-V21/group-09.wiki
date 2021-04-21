@@ -1,10 +1,20 @@
 ## [Milestone 1](https://github.com/DIT112-V21/group-09/milestone/1)
 
-Interactive website to provide front-end interface for SmartRover users to access manual control, mission control and review feedback.
+In this milestone, the interactive website which provides a front-end interface for SmartRover users to access manual control, mission control and review feedback shall be set up.
 
 Functional Requirements:
-* The website can be compiled and launched with NPM packages
-* ...
+* The website  shall be compiled and launched with NPM packages
+
+* The website shall provide the users a navigation menu that enables the user to choose between possible options
+* The website shall provide manual control buttons which allow the users to change the direction and speed of the car
+* The website shall provide the user guidelines on how to use the frontend website and how to control the car. 
+* The website shall enable the user to send commands from a console field
+* The website shall display notifications. 
+
 
 Non-functional requirements:
-* Users can deploy and access website with relative ease
+
+* Users can deploy and access the website with relative ease
+* The page's content should be easy to follow.
+
+
