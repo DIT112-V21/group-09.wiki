@@ -6,7 +6,7 @@ Functional Requirements:
 * The website  shall be compiled and launched with NPM packages
 * The website shall provide the users a navigation menu that enables the user to choose between possible options
 * The website shall provide the user guidelines on how to use the frontend website and how to control the car
-* The website shall display notifications 
+* The website shall display the recent status updates from the car
 
 
 Non-functional requirements:
