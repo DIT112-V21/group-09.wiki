@@ -1,11 +1,22 @@
 ## [Milestone 2](https://github.com/DIT112-V21/group-09/milestone/2)
 
-Being able to send MQTT commands from the frontend website to the current SMCE-gd emulator and manually control the car.
+Being able to send MQTT commands from the front end website to the current SMCE-gd emulator and manually control the car.
 
 Functional Requirements:
-* The system shall be able to send commands to the website to the emulator
-* The website user can manually control the emulator car
-* ...
+- The system shall be able to send commands from the front end website to the emulator
+- The system shall allow for the user to control the Rover manually
+- The system shall allow for the user to set the Rover to drive autonomously
+- The system shall allow for control with buttons
+- The system shall allow for control with text commands
+- The system shall allow for the user to control the speed of the Rover
+- The system shall allow for the user to control the direction of the Rover
+
 
 Non-functional requirements:
-* Users shall be able to control car's direction, start moving and stop moving
+* The system shall have a safe connection to the MQTT server where a backup server is set in place in case of breakdown
+* The system shall transmit data from the emulator to the MQTT server autonomously while activated by the user
+* The system shall transmit data from the emulator to the MQTT server within 1 second after pressing the button
+* The buttons shall be easily identified by the user
+* The different functions for the buttons shall be easily understood by the user
+* The text commands shall be easy to understand for the user
+* The system shall allow for the User to easily connect to the MQTT server
