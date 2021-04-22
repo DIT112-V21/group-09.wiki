@@ -7,6 +7,9 @@ Mission control will have mission lists and mission reports when available.
 Functional requirements:
 * The user shall be able to build mission steps and send as a packet
 * The user shall be able to get meaningful feedback regarding the mission result
+* The user shall be able to get visual feedback from the rover and take screen shots
+
 
 Non-functional requirements: 
 * Users shall be able to execute their missions and get mission status update
+* Users shall be able to edit/update mission steps easily
