@@ -4,17 +4,17 @@ By the end of this milestone, an interactive website that provides a front-end i
 
 Functional Requirements:
 * The website  shall be compiled and launched with NPM packages
-
 * The website shall provide the users a navigation menu that enables the user to choose between possible options
-* The website shall provide manual control buttons which allow the users to change the direction and speed of the car
-* The website shall provide the user guidelines on how to use the frontend website and how to control the car. 
-* The website shall enable the user to send commands from a console field
-* The website shall display notifications. 
+* The website shall provide the user guidelines on how to use the frontend website and how to control the car
+* The website shall display notifications 
 
 
 Non-functional requirements:
 
 * Users can deploy and access the website with relative ease
-* The page's content should be easy to follow.
+* The frontend website display is responsive compatible and correctly proportioned in most common computers 
+* The website should create a smooth user experience, in addition to a good looking user interface
+* The navigation bar layout shall be consistent across all pages
+
 
 
