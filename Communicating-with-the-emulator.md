@@ -1,9 +1,9 @@
 ## [Milestone 2](https://github.com/DIT112-V21/group-09/milestone/2)
 
-Being able to send MQTT commands from the front end website to the current SMCE-gd emulator and manually control the car.
+Being able to send MQTT commands from the front end website to the current SMCE-gd emulator and manually control the SmartRover.
 
 Functional Requirements:
-- The system shall be able to send commands from the front end website to the emulator in order to control the SmartRover 
+- The system shall be able to send commands from the front end website to the emulator 
 - The system shall allow for the User to control the SmartRover manually
 - The system shall allow for the User to set the SmartRover to drive autonomously
 - The system shall allow for control with buttons
