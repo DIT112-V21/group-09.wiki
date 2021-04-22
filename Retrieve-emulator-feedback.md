@@ -14,12 +14,8 @@ Functional Requirements:
 
 Non-functional requirements:
 * Complete and consistent set data is retrieved from emulator, saved into a database and fully accessible for frontend to process for user feedback
-* The system shall display the car telemetry results, feedback and data to the frontend within a time period of 10 seconds maximum set from the action.
+* The system shall display the car telemetry results, feedback and data to the frontend within a time period of 1 second set from the action.
 * The system shall display accurate and reliable results from the emulator to the frontend application
 * The database shall be able to store at least 1 MB of telemetry  results, feedback and data.
-* The system shall be able to withstand 1 user at a time
 * The system shall display feedback in readable english textformat in time order
-* The system shall have a safe connection to the MQTT server where a backup server is set in place in case of breakdown
-* The system shall transmit data from the emulator to the MQTT server autonomously while activated by the user
-* The system shall transmit data from the emulator to the MQTT server within 1 second after pressing the button
 
