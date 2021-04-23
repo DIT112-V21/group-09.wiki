@@ -1,5 +1,5 @@
 * [Home](/DIT112-V21/group-09/wiki)
-* [Setup guides](/DIT112-V21/group-09/wiki/Setup-(-with-dependencies-))
+* [Setup guides](/DIT112-V21/group-09/wiki/Setup-Guides)
   * [MacOS user guidance](/DIT112-V21/group-09/wiki/MacOS-user-build-guide)
   * [Windows user guidance](/DIT112-V21/group-09/wiki/Windows-user-build-guide)
 * [Project milestones](/DIT112-V21/group-09/milestones)
