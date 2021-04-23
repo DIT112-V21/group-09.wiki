@@ -5,9 +5,9 @@
 ## Setup
 Click on the name of your platform to reach the correct page
 
-- [macOS](https://github.com/DIT112-V21/group-09/wiki/macOS)
-- [Windows](https://github.com/DIT112-V21/group-09/wiki/Windows)
-- [Ubuntu](https://github.com/DIT112-V21/group-09/wiki/Ubuntu) 
+- [macOS](/DIT112-V21/group-09/wiki/MacOS-user-build-guide)
+- [Windows](/DIT112-V21/group-09/wiki/Windows-user-build-guide)
+
 
 
 
