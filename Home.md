@@ -2,7 +2,7 @@
 
 # # Welcome to the SmartRover wiki
 
-## Introduction
+
 
 
 
