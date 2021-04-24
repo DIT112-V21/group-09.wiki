@@ -2,7 +2,7 @@
 
 # # Welcome to the SmartRover wiki
 
-(https://media.discordapp.net/attachments/823500188555411502/831184944076030042/SmartRover-logo2.png)
+
 
 
 
