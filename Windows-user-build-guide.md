@@ -1,7 +1,7 @@
 ## Introduction
 In this page you will find all the necessary resources and information that will enable you to run the SmartRover™ frontend app and SMCE-gd emulator sketch to experience the Mars environment and sensation of driving a rover on our neighboring planet. This page would help you to solve all your questions regarding the installation of the each and every software needed to start exploring and we will try to reference other relevant libraries and dependencies to expend the resources further. 
 
-## 1. Install SMCE-gd Emulator ([Courtesy Of ItJustWorks™](https://github.com/ItJustWorksTM/smce-gd/wiki/Windows-setup))
+## 1. Install SMCE-gd Emulator (Courtesy Of [ItJustWorks™](https://github.com/ItJustWorksTM/smce-gd/wiki/Windows-setup))
 
 ### Step 1.1: Get a package Manager
 
