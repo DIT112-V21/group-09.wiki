@@ -3,13 +3,13 @@ In this page you will find all the necessary resources and information that will
 
 ## 1. Install SMCE-gd Emulator ([Courtesy Of ItJustWorksTM](https://github.com/ItJustWorksTM/smce-gd/wiki/Windows-setup))
 
-### Step 0: Get a package Manager
+### Step 1.1: Get a package Manager
 
 [Recommendation is to use Chocolatey as a Manager](https://community.chocolatey.org/courses/installation/installing?method=installing-chocolatey)
 
 For installing the package manager and dependencies start by opening Power Shell in Administrative Mode.
 
-### Step 1: Install Dependencies
+### Step 1.2: Install Dependencies
 
 Use the following commands in Power Shell as Administrator
 
@@ -21,11 +21,11 @@ choco install arduino-cli openssl -y
 choco install visualstudio2019buildtools -y --package-parameters "--add Microsoft.VisualStudio.Workload.VCTools --includeRecommended --passive --locale en-US"
 ```
 
-### Step 2: Install SMCE-Godot
-
-[Check for the latest SMCE-gd installer](https://github.com/ItJustWorksTM/smce-gd/releases)
+### Step 1.3: Install SMCE-Godot
+Once done, go to SMCE-gd emulator's [releases page](https://github.com/ItJustWorksTM/smce-gd/releases), and download the latest `.msi` installer. Run it, disregarding SmartScreen security warning (see [this picture](https://openmindsoftware.org/wp-content/uploads/smartscreen-1024x484.png) if you do not know how to ignore SmartScreen once).
 
 ## 2. Install Smart Rover Front End App
+
 
 ## 3. Get Arduino Sketch File
 
