@@ -1,1 +1,57 @@
-Guide coming soon ...
+## Introduction
+On this page, you will find all the necessary resources and information that will enable you to run the SmartRover™ frontend app and SMCE-gd emulator sketch to experience the Mars environment and sensation of driving a rover on our neighboring planet. This page would help you to solve all your questions regarding the installation of each and every software needed to start exploring and we will try to reference other relevant libraries and dependencies to expand the resources further. 
+
+## 1. Install SMCE-gd Emulator (Courtesy Of [ItJustWorks™](https://github.com/ItJustWorksTM/smce-gd/wiki/Windows-setup))
+
+### Step 1.1: Get a package Manager
+
+[Recommendation is to use Homebrew as a package Manager](https://brew.sh/)
+
+Homebrew can be installed by invoking the following command on the Terminal app
+
+```
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+Now you can install the dependencies. 
+
+### Step 1.2: Install Dependencies
+
+Use the following commands in the Terminal app
+
+```
+brew install --cask cmake
+
+brew install arduino-cli
+
+# brew install openssl # Uncomment this one if your Apple-provided LibreSSL fails to work with SMCE
+```
+### Step 1.3: Install a C++ compiler
+
+If you have not any C++ compiler installed, we recomment you to install AppleClang as it is the default compiler by CMake. 
+You can install AppleClang, by invoking the following command in a Terminal:
+
+```
+xcode-select --install
+```
+Note: The software is no longer available for macOS Catalina or earlier. So you should instead download the latest stable (non-beta) package from the [Apple Developer Downloads page](https://idmsa.apple.com/IDMSWebAuth/signin?appIdKey=891bd3417a7776362562d2197f89480a8547b108fd934911bcbea0110d07f757&path=%2Fdownload%2Fmore%2F%3Fname%3Dfor%2520Xcode&rv=1) .
+
+
+
+### Step 1.4: Install SMCE-Godot
+Once done, go to SMCE-gd emulator's [releases page](https://github.com/ItJustWorksTM/smce-gd/releases), and download the latest `.dmg` installer. Run it, disregarding SmartScreen security warning and drag and drop the SMCE-Godot app into the Applications folder. 
+
+## 2. Install Smart Rover Front End App
+
+
+## 3. Get Arduino Sketch File
+
+
+## 4. Install MQTT
+
+MQTT protocol enables bi-directional communication between the SmartRover emulator and the Frontend app so that you can receive telemetry data and camera stream and send driving commands from the control pad or console terminal. For the best performance, it is recommended to install a local MQTT broker on your computer and configure both the emulator and the frontend to connect to "localhost". Or for a more realistic experience of a "delayed" communication between the SmartRover, Mars Orbiter, and the Earth, you can choose and use from numerous online MQTT brokers.
+
+### Option 1. Install or choose an online MQTT broker
+- List of Servers and brokers at [https://mqtt.org/software/](https://mqtt.org/software/).
+
+### Option 2. Install Mosquitto local broker
+We have used and tested with a local installation of the open-source [Mosquitto broker](https://www.mosquitto.org).
