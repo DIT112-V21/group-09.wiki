@@ -7,5 +7,6 @@
   * [Communicating with the emulator](/DIT112-V21/group-09/wiki/Communicating-with-the-emulator)
   * [Retrieve emulator feedback](/DIT112-V21/group-09/wiki/Retrieve-emulator-feedback)
   * [Mission control frontend](/DIT112-V21/group-09/wiki/Mission-control-frontend)
+  * [User management and data persistence](/DIT112-V21/group-09/wiki/User-management-and-data-persistence)
   * [Emulator UI modification](/DIT112-V21/group-09/wiki/Emulator-UI-modification)
   * [Code sample and documentation](/DIT112-V21/group-09/wiki/Code-sample-and-documentation)
