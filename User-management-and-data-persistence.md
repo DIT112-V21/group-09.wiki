@@ -9,6 +9,7 @@ Functional requirements:
 * Present mission templates and user mission data is stored remotely
 
 Non-functional requirements: 
+* Settings will be one of the main defining UI aspects of this milestone
 * Remote DBMS contain user data, mission data and certain settings that can be stored remotely
 * Users can choose their desired usernames based on generic requirements
 * Users can choose to not to enter their email address
