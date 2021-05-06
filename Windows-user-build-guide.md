@@ -26,6 +26,7 @@ Once done, go to SMCE-gd emulator's [releases page](https://github.com/ItJustWor
 
 ## 2. Install Smart Rover Front End App
 
+To install the Front End App first head over to [the Releases Page](https://github.com/DIT112-V21/group-09/releases). From here click the latest release and then download the latest .exe installer file. Then to install, double click the file. Any potential warning is a standard Windows warning and can be disregarded.
 
 ## 3. Get Arduino Sketch File
 
