@@ -42,7 +42,7 @@ Once done, go to SMCE-gd emulator's [releases page](https://github.com/ItJustWor
 
 ### 2. Install Smart Rover Front End App
 
-To install the latest version of Smart Rover Frontend app, go on our [Releases](https://github.com/DIT112-V21/group-09/releases) page, and download the latest `.dmg`. Then open it disregarding the SmartScreen security warning, finaly, drag and drop the SmartRover app into the Applications folder. 
+To install the latest version of Smart Rover Frontend app, go on our [Releases](https://github.com/DIT112-V21/group-09/releases) page, and download the latest `.dmg`. Then open it disregarding the Gatekeeper warning, finally, drag and drop the SmartRover app into the Applications folder. If your mac still does not allow you to open the app, check the guides to [safely open apps on Mac ](https://support.apple.com/en-us/HT202491). 
 
 
 ### 3. Get Arduino Sketch File
