@@ -3,7 +3,7 @@ On this page, you will find all the necessary resources and information that wil
 
 ## 1. Install SMCE-gd Emulator (Courtesy Of [ItJustWorks™](https://github.com/ItJustWorksTM/smce-gd/wiki/Windows-setup))
 
-## Step 1.1: Get a package Manager
+### Step 1.1: Get a package Manager
 
 [Recommendation is to use Homebrew as a package Manager](https://brew.sh/)
 
@@ -14,7 +14,7 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/in
 ```
 Now you can install the dependencies. 
 
-## Step 1.2: Install Dependencies
+### Step 1.2: Install Dependencies
 
 Use the following commands in the Terminal app
 
@@ -25,7 +25,7 @@ brew install arduino-cli
 
 # brew install openssl # Uncomment this one if your Apple-provided LibreSSL fails to work with SMCE
 ```
-## Step 1.3: Install a C++ compiler
+### Step 1.3: Install a C++ compiler
 
 If you have not any C++ compiler installed, we recomment you to install AppleClang as it is the default compiler by CMake. 
 You can install AppleClang, by invoking the following command in a Terminal:
@@ -37,7 +37,7 @@ Note: The software is no longer available for macOS Catalina or earlier. So you 
 
 
 
-## Step 1.4: Install SMCE-Godot
+### Step 1.4: Install SMCE-Godot
 Once done, go to SMCE-gd emulator's [releases page](https://github.com/ItJustWorksTM/smce-gd/releases), and download the latest `.dmg` installer. Run it, disregarding the security warning, and drag and drop the SMCE-Godot app into the Applications folder. 
 
 ## 2. Install Smart Rover Front End App
