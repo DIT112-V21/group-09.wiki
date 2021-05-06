@@ -29,6 +29,10 @@ Once done, go to SMCE-gd emulator's [releases page](https://github.com/ItJustWor
 
 ## 3. Get Arduino Sketch File
 
+To get the latest version of the SmartRover sketch to run on the SMCE-gd, please visit our [Releases](https://github.com/DIT112-V21/group-09/releases) page. Arduino sketch will be listed as one of the release assets and named like "SmartRover_vx.x.x-sketch.zip" with reference to current release version.
+After you download and save the zip file into your computer, please extract it so that you have "SmartRover/SmartRover.ino" structure intact. 
+
+From SMCE-gd emulator, you can navigate the above folder you have extracted and select ino sketch file to compile. That's it.
 
 ## 4. Install MQTT
 
