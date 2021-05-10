@@ -1,8 +1,8 @@
 ## Introduction
-Having the control of a vehicle remotely is hard, but if it's located on Mars it's even harder. This page will arm users and thoroughly explain everything in a paint-by-numbers fashion. Leaving nothing to interpretation. It's Mars isn't it? 
+Having the control of a vehicle remotely is hard, but if it's located on Mars it's even harder. This page will thoroughly explain everything in a paint-by-numbers fashion. Leaving nothing to interpretation. It's Mars isn't it? 
 
 ## Control pad
-- Heading - Heading results are displayed on Mission Control, enabling the user to get a clear understanding of the compass direction of the vehicles nose. 
+- Heading - Heading results are displayed on Mission Control. On the Control pad we use buttons with arrows in order to symbolise all the possible directions. These buttons have a direct correlation with the Control pad in the Telemetry feed. The user has the possibility to get real-time data and bidirectional information exchange from himself to the SmartRover. All this via the MQTT software which is set in place to serve as a publish/subscribe messaging protocol. To get access to the heading on the Control panel use the arrows that are displayed on the Mission Control page, on the right side of the page. Clicking the buttons will directly translate to the SmartRover. Sending accurate commands to it. 
 - Throttle - Throttle results are displayed on Mission Control, enabling the user to control the engine power of the SmartRover vehicle. A solid feature on an uninhabitable planet. 
 - Speed - Speed of the SmartRover vehicle is displayed on Mission Control, enabling the user to have an accurate estimation of the SmartRovers speed. 
 - Turn angle - Dire and unpredictable circumstances sometimes require hasty decisions. You can't second guess in an environment like Mars. Therefor you will need to be well aware and in full charge of the turn angle of the SmartRover vehicle. Rocks, wind and mountains you name it. 
@@ -11,16 +11,16 @@ Having the control of a vehicle remotely is hard, but if it's located on Mars it
 Control buttons
 
 ## Telemetry
-- Heading
-- Throttle
-- Speed
-- Turn angle
-- Total distance
+- Heading - On the Telemetry field, data regarding the heading will be displayed in real-time through a synchronization with the SmartRover. By moving the SmartRover the vehicles heading will be affected and continuously updated on the Telemetry field. The result and data will be translated to degrees. 
+- Throttle - Throttle will be displayed in % and will describe the correlation between power or speed and the regulation of the engine. By monitoring the speed of the vehicle you will directly affect the Throttle which will be picked up and translated into the Telemetry field. 
+- Speed - The speed of the SmartRover will also be displayed in the Telemetry field and translated to m/s. By monitoring the SmartRover, by setting and modulating the overall speed and acceleration will set off a chain reaction to the Telemetry field. Displaying accurate data in real-time and by sequence of events in order. 
+- Turn angle - By using the Control Panel or sending commands to the SmartRover you will be able to change and monitor the SmartRovers direction completely. Commands will be discussed further down, but by using the Control Panel, the buttons representing possible direction will trigger the SmartRover to move or try to move accordingly with regards to possible obstacles or interruptions. 
+- Total distance - The total distance will be collected upon spawning in the Mars landscape. Every distance that was travelled will be logged and added. The unit in which everything will be calculated is in meters. This will grant the user control over the mileage in addition to providing a useful tool to estimate and approximate with regards to mileage and distance travelled. 
 
 ## Terminal console
 
-- Commands
-- How to drive
+- Commands - The SmartRover is programmed to respond to different ascribed commands. Each with a set of instructions that the SmartRover is able to complete and follow through with. With respect to the circumstances and the complexity of the game. //List of commands for user
+- How to drive - The SmartRover was designed and equipped with a Control Panel that resembles that of a real car. Only difference is that the SmartRover is monitored remotely. Meaning that it communicates with the user by reeling data through a server called the Broker(MQTT). By pressing a button or writing an ascribed command for the SmartRover the user will be able to steer the SmartRover and exercise full control over its entirety. From the direction, acceleration, speed to turning angle or heading. All this information can be retrieved in the Mission Control page of the SmartRover. 
 - Ask date and time
 - More stuff
 
