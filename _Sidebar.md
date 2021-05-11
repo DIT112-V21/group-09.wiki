@@ -4,6 +4,7 @@
   * [Windows user guidance](/DIT112-V21/group-09/wiki/Windows-user-build-guide)
 * [How to pages](https://github.com/DIT112-V21/group-09/wiki/Manual-control-of-the-Rover)
   * [Manual control](/DIT112-V21/group-09/wiki/Manual-control-of-the-Rover)
+* [Tech/framework used](https://github.com/DIT112-V21/group-09/wiki/Tech-framework-used)
 * [Project milestones](/DIT112-V21/group-09/milestones)
   * [Frontend website](/DIT112-V21/group-09/wiki/Front-end-website)
   * [Communicating with the emulator](/DIT112-V21/group-09/wiki/Communicating-with-the-emulator)
