@@ -10,9 +10,21 @@ Having the control of a vehicle remotely is hard, but if it's located on Mars it
 <li><strong>Camera</strong><br /> The camera button located on the top left corner is the starting point for all camera related activities. Snapshots, footage of the SmartRover a long with a livestream of the excursion will all be accessed through that centralised application. Easy, accessible and efficient. 
 
  
-<li><strong>Turn angle</strong><br />Dire and unpredictable circumstances sometimes require hasty decisions. You can't second guess in an environment like Mars. Therefor you will need to be well aware and in full charge of the turn angle of the SmartRover vehicle. Rocks, wind and mountains you name it.</li>
-<li><strong>Total distance</strong><br />Strolling around the street is not the same as strolling around Mars. In the street you have postal code, street numbers and street signs and on Mars you have uhm...Not alto much. So knowing how far you have travelled is a crucial number to have access to.</li>
-</ul></p>
+<li><strong>Up arrow</strong><br /> A up arrow will direct the SmartRover in a straight direction with respect to the heading off the SmartRover vehicle and increment the speed upon clicking the button in either direction. </li>
+
+<li><strong>On button</strong><br /> Will activate and deactivate the SmartRover. When the button is clicked it can display one of which modes indicated by specific set of colouring. Green and Grey. Green color indicates that the SmartRover has been turned on and is now reactive to commands given to it from Manual Control Panel. When clicking the green button the SmartRover will be deactivated from its previously active state. A deactivated state is indicated by grey. A color that is set to default for the Panel. </li>
+
+<li><strong>Left arrow</strong><br /> A left arrow will direct the SmartRover to the left incrementally with each left click. </li>
+<li><strong>Stop Button</strong><br /> The Stop Button will stop the SmartRover with no braking distance independent of the speed of the SmartRover</li>
+<li><strong>Right arrow</strong><br /> The right arrow will direct the SmartRover to the left incrementally with each right click. </li>
+<li><strong>MQTT Activation Button</strong><br /> The MQTT Activation Button on the bottom left corner will connect the SmartRover to the server and make it communicate, receive and transfer data through a central hub called the broker. You will have the option to get live retrievals from the SmartRover translated in to field on the Manual Control page. Everything close to hand on a single page. How effortless! 
+</li>
+<li><strong>Down arrow</strong><br /> The Down arrow will reverse the SmartRover and the speed will also be incremented with each click. </li>
+
+<li><strong>Obstacle Avoidance Button</strong><br /> The Obstacle Avoidance Button will activate the obstacles avoidance function that will activate the SmartRovers sensors for detecting nearby obstacles within a given radius.  </li>
+
+
+
 
 Control buttons
 
