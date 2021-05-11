@@ -1,5 +1,6 @@
 ## Introduction
 Having the control of a vehicle remotely is hard, but if it's located on Mars it's even harder. This page will thoroughly explain everything in a paint-by-numbers fashion. Leaving nothing to interpretation. It's Mars isn't it? 
+<p align="center"><img width="500" alt="Manual control page" src="https://user-images.githubusercontent.com/12103628/117798026-41d6fb00-b283-11eb-83cd-d2239159808c.png"></p>
 
 ## Control pad
 - Heading - Heading results are displayed on Mission Control. On the Control pad we use buttons with arrows in order to symbolise all the possible directions. These buttons have a direct correlation with the Control pad in the Telemetry feed. The user has the possibility to get real-time data and bidirectional information exchange from himself to the SmartRover. All this via the MQTT software which is set in place to serve as a publish/subscribe messaging protocol. To get access to the heading on the Control panel use the arrows that are displayed on the Mission Control page, on the right side of the page. Clicking the buttons will directly translate to the SmartRover. Sending accurate commands to it. 
