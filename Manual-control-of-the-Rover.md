@@ -6,8 +6,10 @@ Having the control of a vehicle remotely is hard, but if it's located on Mars it
 
 <p align="justified"><img align="right" width="320" alt="Manual control page" src="https://user-images.githubusercontent.com/12103628/117802243-d5aac600-b287-11eb-970a-94f25e597ed2.png">
 <ul>
-<li><strong>Heading</strong><br />Heading results are displayed on Mission Control. On the Control pad we use buttons with arrows in order to symbolise all the possible directions. These buttons have a direct correlation with the Control pad in the Telemetry feed. The user has the possibility to get real-time data and bidirectional information exchange from himself to the SmartRover. All this via the MQTT software which is set in place to serve as a publish/subscribe messaging protocol. To get access to the heading on the Control panel use the arrows that are displayed on the Mission Control page, on the right side of the page. Clicking the buttons will directly translate to the SmartRover. Sending accurate commands to it.</li>
-<li><strong>Throttle</strong><br />Throttle results are displayed on Mission Control, enabling the user to control the engine power of the SmartRover vehicle. A solid feature on an uninhabitable planet.</li>
+<li><strong>Heading</strong><br /></li>
+
+<li><strong>Throttle</strong><br /> </li>
+
 <li><strong>Speed</strong><br />Speed of the SmartRover vehicle is displayed on Mission Control, enabling the user to have an accurate estimation of the SmartRovers speed. 
 <li><strong>Turn angle</strong><br />Dire and unpredictable circumstances sometimes require hasty decisions. You can't second guess in an environment like Mars. Therefor you will need to be well aware and in full charge of the turn angle of the SmartRover vehicle. Rocks, wind and mountains you name it.</li>
 <li><strong>Total distance</strong><br />Strolling around the street is not the same as strolling around Mars. In the street you have postal code, street numbers and street signs and on Mars you have uhm...Not alto much. So knowing how far you have travelled is a crucial number to have access to.</li>
