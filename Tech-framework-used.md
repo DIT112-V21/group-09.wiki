@@ -4,7 +4,7 @@
 ### Arduino & C++
 Arduino is a cross platform applicational text editor for writing code in C++ which is a general purpose programming language used to develop systems, browsers, games and other. It supports different ways of programming. Procedural, object-oriented and functional to name a few. A highly flexible programming language. 
 
-For more extensive information about Arduino and more in-depth installation guide, please visit their [homepage](https://github.com/platisd/smartcar_shield/wiki)  
+For more extensive information about Arduino and more in-depth installation guide, please visit their [homepage](https://www.arduino.cc/en/Guide/Introduction)  
 
 ## Frontend
 ### Electron 
