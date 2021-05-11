@@ -6,9 +6,6 @@ Having the control of a vehicle remotely is hard, but if it's located on Mars it
 
 <p align="justified"><img align="right" width="320" alt="Manual control page" src="https://user-images.githubusercontent.com/12103628/117802243-d5aac600-b287-11eb-970a-94f25e597ed2.png">
 <ul>
-<li><strong>Heading</strong><br />Head</li>
-
-<li><strong>Throttle</strong><br /> Throttle</li>
 
 <li><strong>Speed</strong><br />Speed of the SmartRover vehicle is displayed on Mission Control, enabling the user to have an accurate estimation of the SmartRovers speed. 
 <li><strong>Turn angle</strong><br />Dire and unpredictable circumstances sometimes require hasty decisions. You can't second guess in an environment like Mars. Therefor you will need to be well aware and in full charge of the turn angle of the SmartRover vehicle. Rocks, wind and mountains you name it.</li>
