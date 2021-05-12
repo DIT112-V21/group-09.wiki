@@ -12,21 +12,20 @@ Having the control of a vehicle remotely is hard, but if it's located on Mars it
  
 <li><strong>Up arrow</strong><br /> A up arrow will direct the SmartRover in a straight direction with respect to the heading off the SmartRover vehicle and increment the speed upon clicking the button in either direction. </li>
 
-<li><strong>On button</strong><br /> Will activate and deactivate the SmartRover. When the button is clicked it can display one of which modes indicated by specific set of colouring. Green and Grey. Green color indicates that the SmartRover has been turned on and is now reactive to commands given to it from Manual Control Panel. When clicking the green button the SmartRover will be deactivated from its previously active state. A deactivated state is indicated by grey. A color that is set to default for the Panel. </li>
+<li><strong>Power button</strong><br /> Will activate and deactivate the SmartRover. When the button is clicked it can display one of which modes indicated by specific set of colouring. Green and Grey. Green color indicates that the SmartRover has been turned on and is now reactive to commands given to it from Manual Control Panel. When clicking the green button the SmartRover will be deactivated from its previously active state. A deactivated state is indicated by grey. A color that is set to default for the Panel. </li>
 
 <li><strong>Left arrow</strong><br /> A left arrow will direct the SmartRover to the left incrementally with each left click. </li>
 <li><strong>Stop Button</strong><br /> The Stop Button will stop the SmartRover with no braking distance independent of the speed of the SmartRover</li>
 <li><strong>Right arrow</strong><br /> The right arrow will direct the SmartRover to the left incrementally with each right click. </li>
-<li><strong>MQTT Activation Button</strong><br /> The MQTT Activation Button on the bottom left corner will connect the SmartRover to the server and make it communicate, receive and transfer data through a central hub called the broker. You will have the option to get live retrievals from the SmartRover translated in to field on the Manual Control page. Everything close to hand on a single page. How effortless! 
+<li><strong>Satellite connection button</strong><br /> The Satellite connection button on the bottom left corner will connect the SmartRover to the Mars Orbiter satellite to transfer telemetry and camera data from the SmartRover through a central hub called the broker. Telemetry data will be updated every 3 seconds and camera feed will live at VGA (30 fps) resolution. 
 </li>
 <li><strong>Down arrow</strong><br /> The Down arrow will reverse the SmartRover and the speed will also be incremented with each click. </li>
 
-<li><strong>Obstacle Avoidance Button</strong><br /> The Obstacle Avoidance Button will activate the obstacles avoidance function that will activate the SmartRovers sensors for detecting nearby obstacles within a given radius.  </li>
+<li><strong>Obstacle Avoidance Button</strong><br /> The Obstacle Avoidance Button will activate the obstacles avoidance function that will activate the SmartRovers sensors for detecting nearby obstacles within a given radius.  </li></ul>
 
+Now you can easily control the Rover. Everything close to hand on a single page. How effortless! 
+</p>
 
-
-
-Control buttons
 
 ## Telemetry
 - Heading - On the Telemetry field, data regarding the heading will be displayed in real-time through a synchronization with the SmartRover. By moving the SmartRover the vehicles heading will be affected and continuously updated on the Telemetry field. The result and data will be translated to degrees. 
