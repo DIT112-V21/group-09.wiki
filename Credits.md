@@ -1,3 +1,8 @@
+## Add-ons and plugins
+- Leaflet.js [Editable Polylines](https://github.com/tkrajina/leaflet-editable-polyline) plugin
+- QR scanner by [Nimiq](https://github.com/nimiq/qr-scanner)
+- Leaflet.fullscreen by [Mapbox](https://github.com/Leaflet/Leaflet.fullscreen)
+
 ## 3D Models
 - Mars Perseverance Rover, 3D Model by [NASA/JPL-Caltech](https://mars.nasa.gov/resources/25042/mars-perseverance-rover-3d-model/)
 - Jezero Crater - Perseverance Landing Site by [blrr.studio](https://sketchfab.com/3d-models/jezero-crater-perseverance-landing-site-52813a0a07984b01a789579a60f29428)
