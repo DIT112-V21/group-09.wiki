@@ -42,5 +42,4 @@ Now you can easily control the Rover. Everything close to hand on a single page.
 - More stuff
 
 ## Serial feed
-
-Serial feed description text
+Serial feed will display activities of the SmartRover in plain and understandable text format for the user. It will demonstrate and translate activities executed by the SmartRover and display it on the serial feed in time order for the user to see. This can include speed, acceleration, turning angle and finding mission tasks and its whereabouts. All this information will come in handy when trying to navigate to set mission tasks in addition to notifying and displaying actions performed by the SmartRover so that the user can follow up on what actions have been taken in order to evaluate the mission tasks and its progress. All in all the Serial Feed function will provide users with crucial and relevant information in simple and plain text format. Something which is of huge importance for missions on a foreign and peculiar planet like Mars. 
