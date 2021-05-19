@@ -12,9 +12,9 @@ Mars has captivated humans interest since we first set an eye to the star-like o
 
 ## Set up guide
 
-### MacOS user guidance 
+### [MacOS user guidance]  
 
-### Windows user guidance
+### [Windows user guidance]
 
  
 
