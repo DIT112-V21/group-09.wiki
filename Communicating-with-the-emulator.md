@@ -1,7 +1,15 @@
 ## [Milestone 2](https://github.com/DIT112-V21/group-09/milestone/2)
 
+Milestone 2 was were our efforts were designated to creating and establishing a communication gateway via MQTT by keeping bandwidth requirements to a minimum, reducing update rates to mere seconds, maximising bandwidth along with establishing remote sensing and control. Perfectly suitable for our project both in terms of technicality and with resembling a close to real life experience which is something that runs through our entire work. 
+
+The gateway for sending data and commands between the SmartRover and the frontend website is something which uniquely identifies our project. The design model of client/server which [MQTT](https://mqtt.org/) is based upon is well beyond suitable for our application where it allows us to utilise all of its benefits to maximise the user experience. Making our application fast, efficient and highly reliable and safe. Thus centralising all the decision making to the user. 
+
+![Manual Control](https://user-images.githubusercontent.com/69873607/119181656-326d6400-ba72-11eb-9acc-670752fbd86d.png)
 
 
+Everything from steering the SmartRover, assigning mission tasks, choosing what to display on the frontend application to activating any of the desired and inbuilt functionalities. 
+
+[]
 Being able to send MQTT commands from the front end website to the current SMCE-gd emulator and manually control the SmartRover.
 
 Functional Requirements:
