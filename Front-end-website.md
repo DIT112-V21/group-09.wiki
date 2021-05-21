@@ -5,6 +5,7 @@ Milestone 1 was a crucial milestone though it would lay the foundation for the e
 What distinguished our frontend application was the design. Not only was it clear, concise and user-controlled but in addition to that it coincides with the overall theme of the project where a martian environment was desirable not only with the martian environment and the customised SmartRover but also with the frontend application. Where great emphasis was put on design in order to elevate the user experience and make the it as close to real as possible by drawing inspiration from leading experts in the field of space exploration. 
 
 The idea was to centralise everything to the frontend application and categorise everything into sections so that navigation becomes easy and effortless by having all the relevant information compressed into each section which is adequately descriptive by itself.![Screenshot 2021-05-21 at 19 28 47](https://user-images.githubusercontent.com/69873607/119176053-e7038780-ba6a-11eb-8239-8f27e0d40e76.png)
+
 All to increase the user experience and making every single bit of relevant and useful information accessible and most importantly easy to find
 
 
