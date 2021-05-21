@@ -1,6 +1,11 @@
 ## [Milestone 1](https://github.com/DIT112-V21/group-09/milestone/1)
 
-By the end of this milestone, an interactive website that provides a front-end interface for SmartRover shall be set up. And, the users will have access to manual control, mission control, review feedback, and help pages.
+Milestone 1 was a crucial milestone though it would lay the foundation for the entire project and make up for a big chunk of the users experience because its the first thing that the user encounters. So a good first impression was always in the back of our mind. It was carefully designed to provide users with a clear, interactive and entirely user-controlled frontend application that provided users with essential feedback through an aesthetic design. Therefor we focused on the core functions and distributed our resources accordingly furthermore creating a user interface that was easy, efficient and eye-pleasing. A combination like no other. 
+
+What distinguished our frontend application was the design. Not only was it clear, concise and user-controlled but in addition to that it coincides with the overall theme of the project where a martian environment was desirable not only with the martian environment and the customised SmartRover but also with the frontend application. Where great emphasis was put on design in order to elevate the user experience and make the it as close to real as possible by drawing inspiration from leading experts in the field of space exploration. 
+
+The idea was to centralise everything to the frontend application and categorise everything into sections so that navigation becomes easy and effortless by having all the relevant information compressed into each section which is adequately descriptive by itself. All to increase the user experience and making every single bit of relevant and useful information accessible and most importantly easy to find![Screenshot 2021-05-21 at 19 28 47](https://user-images.githubusercontent.com/69873607/119176053-e7038780-ba6a-11eb-8239-8f27e0d40e76.png)
+
 
 Functional Requirements:
 * The website  shall be compiled and launched with NPM packages
