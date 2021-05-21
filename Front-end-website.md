@@ -8,7 +8,7 @@ The idea was to centralise everything to the frontend application and categorise
 
 ![Screenshot 2021-05-21 at 19 28 47](https://user-images.githubusercontent.com/69873607/119176053-e7038780-ba6a-11eb-8239-8f27e0d40e76.png)
 
-All to increase the user experience and making every single bit of relevant and useful information accessible and most importantly easy to find
+All to increase the user experience and making every single bit of relevant and useful information accessible and most importantly easy to find. Very seldom a website is immune to misunderstandings and confusion. Something that happens to even the best. So we decided to add a Help section where we place our maximum efforts into addressing problems associated with the application by using colloquial language and by guiding the users in a paint by numbers fashion so that any problem is resolved to the best of our ability. 
 
 
 Functional Requirements:
