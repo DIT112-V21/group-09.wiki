@@ -24,6 +24,10 @@ To build a new mission simply follow the instructions in Mission Control part ne
 
 ## Mission Table
 
+Customized routes can also be made with the Mission Table. The Mission Table consists of a new number of rows. Each row will set the Heading, Speed and Distance for the SmartRover to follow. When ready, these rows will be sent as a set of commands to the SmartRover.
 
+To add more steps, click the Add Step option. To delete a row, click the boxes next to the step numbers that should be deleted and click Delete Step.
+
+Default Speed is set to 30.
 
 ...
