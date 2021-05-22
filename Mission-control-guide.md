@@ -30,4 +30,4 @@ When ready, these rows will be sent as a set of commands to the SmartRover.
 
 ## Status Feed
 
-In the Status Feed tab the user can find the output console where messages from the SmartRover will be displayed. This makes it possible to follow current mission progress even without video output.
+In the Status Feed tab the user can find the output console where messages from the SmartRover will be displayed. During the Mission this makes it possible to follow current mission progress even without video output.
