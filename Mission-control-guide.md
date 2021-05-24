@@ -8,7 +8,25 @@ Mission Control is where you as a user can customize and build your own Mission 
 
 ## Mission Map
 
-In the Mission Map section the missions are planned on the overhead map. The mission is to go from the Landing Site to the Target by following the route shown on the map. Below the map are the options in tick boxes. The mission starts from the Landing Site which is the red circle. There are five different Mission Targets to choose from represented by the yellow squares. Rocks and obstacles are spread around the map to give an extra challenge. Suggested routes are shown by the lines from the Starting Site to each Target. The line can be customized by click and drag.
+In the Mission Map section the missions are planned on the overhead map. The mission is to go from the Landing Site to the Target by following the route shown on the map. Below the map are options for what to display on the map. 
+
+* Landing Site
+
+The mission starts from the Landing Site which is the red circle. The starting point can not be changed.
+
+* Mission Target
+
+There are five different Mission Targets to choose from represented by the yellow squares.
+
+* Rocks and obstacles
+
+Rocks and obstacles are spread around the map to give an extra challenge.
+
+* Suggested Routes
+
+Suggested routes are shown by the lines from the Starting Site to each Target. The line can be customized by click and drag when creating a new mission.
+
+* Zoom
 
 In the upper left corner of the map are Zoom options and the show Full Screen option.
 
