@@ -7,7 +7,7 @@
   * [Manual control guide](/DIT112-V21/group-09/wiki/Manual-control-of-the-Rover)
   * [Mission control guide](/DIT112-V21/group-09/wiki/Mission-control-guide)
 * [Tech/framework used](https://github.com/DIT112-V21/group-09/wiki/Technology-&-Frameworks)
-* [Project milestones](/DIT112-V21/group-09/milestones)
+* [Project milestones](/DIT112-V21/group-09/wiki/Features-summary)
   * [Frontend website](/DIT112-V21/group-09/wiki/Front-end-website)
   * [Communicating with the emulator](/DIT112-V21/group-09/wiki/Communicating-with-the-emulator)
   * [Retrieve emulator feedback](/DIT112-V21/group-09/wiki/Retrieve-emulator-feedback)
