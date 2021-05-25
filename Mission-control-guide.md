@@ -36,26 +36,24 @@ In the upper left corner of the map are Zoom options and the show Full Screen op
 
 To build a new mission simply follow the instructions in Mission Control part next to the map.
 
-
 1. First select the Mission Target from the options. There are five different mission targets to choose from. The planned route is then shown by the line between these points.
 
 2. To customize the planned route simply click and drag the mid point square on the line. When editing the line, new midpoints will be added. To delete midpoints, right click on the midpoint. To restart the mission building, click the yellow box next to the drop down options. This will go back to step 1.
 
 3. When the mission is ready to start click Execute Mission.
 
-</p>
-<br clear="right">
-
 ## Mission Table
+
+Customized routes can also be made with the Mission Table. 
 
 ![table](https://user-images.githubusercontent.com/81104142/119553118-9b6b1980-bd9b-11eb-8895-04a59e6f5220.png)
 
-Customized routes can also be made with the Mission Table. The Mission Table consists of an optional number of rows called steps. Each step will set the Heading, Speed and Distance for the SmartRover to follow. To add more steps, click the Add Step option. To delete steps, choose the steps by checking the boxes next to the step numbers and click Delete Step. Note that there is a default value for Speed. This means that a throttle value of 30 will be applied for the mission if leaving it at 0 in the table.
+The Mission Table consists of an optional number of rows called steps. Each step will set the Heading, Speed and Distance for the SmartRover to follow. To add more steps, click the Add Step option. To delete steps, choose the steps by checking the boxes next to the step numbers and click Delete Step. Note that there is a default value for Speed. This means that a throttle value of 30 will be applied for the mission if leaving it at 0 in the table.
 
 When ready, these rows will be sent as a set of commands to the SmartRover. To start the mission press the "Execute Commands" button
 
 ## Status Feed
 
-![feed](https://user-images.githubusercontent.com/81104142/119553063-88f0e000-bd9b-11eb-8c29-7356fe97134a.png)
-
 In the Status Feed tab the user can find the output console where messages from the SmartRover will be displayed. During the Mission this makes it possible to follow current mission progress even without video output.
+
+![feed](https://user-images.githubusercontent.com/81104142/119553063-88f0e000-bd9b-11eb-8c29-7356fe97134a.png)
