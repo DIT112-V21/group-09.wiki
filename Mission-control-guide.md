@@ -48,10 +48,14 @@ To build a new mission simply follow the instructions in Mission Control part ne
 
 ## Mission Table
 
+![table](https://user-images.githubusercontent.com/81104142/119553118-9b6b1980-bd9b-11eb-8895-04a59e6f5220.png)
+
 Customized routes can also be made with the Mission Table. The Mission Table consists of an optional number of rows called steps. Each step will set the Heading, Speed and Distance for the SmartRover to follow. To add more steps, click the Add Step option. To delete steps, choose the steps by checking the boxes next to the step numbers and click Delete Step. Note that there is a default value for Speed. This means that a throttle value of 30 will be applied for the mission if leaving it at 0 in the table.
 
 When ready, these rows will be sent as a set of commands to the SmartRover. To start the mission press the "Execute Commands" button
 
 ## Status Feed
+
+![feed](https://user-images.githubusercontent.com/81104142/119553063-88f0e000-bd9b-11eb-8c29-7356fe97134a.png)
 
 In the Status Feed tab the user can find the output console where messages from the SmartRover will be displayed. During the Mission this makes it possible to follow current mission progress even without video output.
