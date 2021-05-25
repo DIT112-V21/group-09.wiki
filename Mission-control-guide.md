@@ -10,6 +10,9 @@ Mission Control is where you as a user can customize and build your own Mission 
 
 In the Mission Map section the missions are planned on the overhead map. The mission is to go from the Landing Site to the Target by following the route shown on the map. Below the map are options for what to display on the map. 
 
+![map](https://user-images.githubusercontent.com/81104142/119553092-927a4800-bd9b-11eb-9e64-980c0890e5a8.png)
+
+
 * Landing Site
 
 The mission starts from the Landing Site which is the red circle. The starting point can not be changed.
