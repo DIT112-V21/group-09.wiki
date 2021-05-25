@@ -19,4 +19,13 @@ You can install mosquitto broker from their website (https://mosquitto.org/downl
 
 ### How to configure Mosquitto broker
 ### How to configure SmartRover MQTT settings
+It is too easy to configure our SmartRover MQTT settings, you just do it in a three steps
+ * #### 1. Click "SETTINGS" in SmartRover app main navigation menu
+<p align="left"><img src="https://github.com/DIT112-V21/group-09/blob/MQTT-Broker-Setup/frontendApp/assets/images/Settings-1.png" width="50%"></p>
+
+ * #### 2. Click on "MQTT SETTINGS" tab in the left
+<p align="left"><img src="https://github.com/DIT112-V21/group-09/blob/MQTT-Broker-Setup/frontendApp/assets/images/Settings-2.png" width="50%"></p>
+
+* #### 3. Then you can start inserting the required fields
+
 ### Common problems and troubleshooting
