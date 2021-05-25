@@ -1,7 +1,9 @@
 MQTT protocol enables bi-directional communication between the SmartRover emulator and the Frontend app, so that you can receive telemetry data and camera stream and send driving commands from control pad or console terminal. For the best performance, it is recommended to install a local MQTT broker on your computer and configure both emulator and the frontend to connect to "localhost". Or for more realistic experience of a "delayed" communication between the SmartRover, Mars Orbiter and the Earth, you can choose and use from numerous online MQTT brokers.
+***
+
 ## How to install Mosquitto broker (https://mosquitto.org/download/)
-  ### macOS
-#### 1. Install Homebrew (https://brew.sh/)
+**macOS**
+**1. Install Homebrew (https://brew.sh/)**
 In your macOS Terminal paste this command
 ```
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
@@ -12,13 +14,16 @@ and paste this command to your macOS terminal
 ```
 brew install mosquitto
 ```
-  ### Windows
+  #### Windows
 You can install mosquitto broker from their website (https://mosquitto.org/download/) or click on the latest releases for direct download
 - [mosquitto-2.0.10-install-windows-x64.exe](https://mosquitto.org/files/binary/win64/mosquitto-2.0.10-install-windows-x64.exe)
 - [mosquitto-2.0.10-install-windows-x32.exe](https://mosquitto.org/files/binary/win32/mosquitto-2.0.10-install-windows-x86.exe)
+***
 
-### How to configure Mosquitto broker
-### How to configure SmartRover MQTT settings
+## How to configure Mosquitto broker
+***
+
+## How to configure SmartRover MQTT settings
 It is too easy to configure our SmartRover MQTT settings, you just do it in a three steps
  * #### 1. Click "SETTINGS" in SmartRover app main navigation menu
 <p align="left"><img src="https://user-images.githubusercontent.com/70433638/119555108-c22a4f80-bd9d-11eb-98e8-4a8db5772e2b.png" width="50%"></p>
@@ -27,5 +32,8 @@ It is too easy to configure our SmartRover MQTT settings, you just do it in a th
 <p align="left"><img src="https://user-images.githubusercontent.com/70433638/119555136-cd7d7b00-bd9d-11eb-945c-8b47942236e8.png" width="50%"></p>
 
 * #### 3. Then you can start inserting the required fields
+***
 
-### Common problems and troubleshooting
+## Common problems and troubleshooting
+***
+
