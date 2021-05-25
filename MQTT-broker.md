@@ -13,7 +13,7 @@ and paste this command to your macOS terminal
 brew install mosquitto
 ```
   ### Windows
-You can install mosquitto broker from their website (https://mosquitto.org/download/) or click on the latest realeases for direct download
+You can install mosquitto broker from their website (https://mosquitto.org/download/) or click on the latest releases for direct download
 - [mosquitto-2.0.10-install-windows-x64.exe](https://mosquitto.org/files/binary/win64/mosquitto-2.0.10-install-windows-x64.exe)
 - [mosquitto-2.0.10-install-windows-x32.exe](https://mosquitto.org/files/binary/win32/mosquitto-2.0.10-install-windows-x86.exe)
 
@@ -21,10 +21,10 @@ You can install mosquitto broker from their website (https://mosquitto.org/downl
 ### How to configure SmartRover MQTT settings
 It is too easy to configure our SmartRover MQTT settings, you just do it in a three steps
  * #### 1. Click "SETTINGS" in SmartRover app main navigation menu
-<p align="left"><img src="https://github.com/DIT112-V21/group-09/blob/MQTT-Broker-Setup/frontendApp/assets/images/Settings-1.png" width="50%"></p>
+<p align="left"><img src="https://user-images.githubusercontent.com/70433638/119555108-c22a4f80-bd9d-11eb-98e8-4a8db5772e2b.png" width="50%"></p>
 
  * #### 2. Click on "MQTT SETTINGS" tab in the left
-<p align="left"><img src="https://github.com/DIT112-V21/group-09/blob/MQTT-Broker-Setup/frontendApp/assets/images/Settings-2.png" width="50%"></p>
+<p align="left"><img src="https://user-images.githubusercontent.com/70433638/119555136-cd7d7b00-bd9d-11eb-945c-8b47942236e8.png" width="50%"></p>
 
 * #### 3. Then you can start inserting the required fields
 
