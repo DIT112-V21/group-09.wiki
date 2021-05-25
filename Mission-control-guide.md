@@ -8,10 +8,9 @@ Mission Control is where you as a user can customize and build your own Mission 
 
 ## Mission Map
 
-In the Mission Map section the missions are planned on the overhead map. The mission is to go from the Landing Site to the Target by following the route shown on the map. Below the map are options for what to display on the map. 
+In the Mission Map section the missions are planned on the overhead map. The mission is to go from the Landing Site to the Target by following the route shown on the map. Below the map are options for what to display on the map.
 
-![map](https://user-images.githubusercontent.com/81104142/119553092-927a4800-bd9b-11eb-9e64-980c0890e5a8.png)
-
+![mission](https://user-images.githubusercontent.com/81104142/119558353-94dfa080-bda1-11eb-9303-e9ca4e110f56.png)
 
 * Landing Site
 
@@ -37,13 +36,15 @@ In the upper left corner of the map are Zoom options and the show Full Screen op
 
 To build a new mission simply follow the instructions in Mission Control part next to the map.
 
+
 1. First select the Mission Target from the options. There are five different mission targets to choose from. The planned route is then shown by the line between these points.
 
 2. To customize the planned route simply click and drag the mid point square on the line. When editing the line, new midpoints will be added. To delete midpoints, right click on the midpoint. To restart the mission building, click the yellow box next to the drop down options. This will go back to step 1.
 
 3. When the mission is ready to start click Execute Mission.
 
-![builder](https://user-images.githubusercontent.com/81104142/119552899-53e48d80-bd9b-11eb-943b-c9c8179dda43.png)
+</p>
+<br clear="right">
 
 ## Mission Table
 
