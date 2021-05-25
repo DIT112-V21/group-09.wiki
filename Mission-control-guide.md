@@ -43,6 +43,8 @@ To build a new mission simply follow the instructions in Mission Control part ne
 
 3. When the mission is ready to start click Execute Mission.
 
+![builder](https://user-images.githubusercontent.com/81104142/119552899-53e48d80-bd9b-11eb-943b-c9c8179dda43.png)
+
 ## Mission Table
 
 Customized routes can also be made with the Mission Table. The Mission Table consists of an optional number of rows called steps. Each step will set the Heading, Speed and Distance for the SmartRover to follow. To add more steps, click the Add Step option. To delete steps, choose the steps by checking the boxes next to the step numbers and click Delete Step. Note that there is a default value for Speed. This means that a throttle value of 30 will be applied for the mission if leaving it at 0 in the table.
