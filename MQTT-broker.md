@@ -2,7 +2,11 @@ MQTT protocol enables bi-directional communication between the SmartRover emulat
 ***
 
 ## How to install Mosquitto broker (https://mosquitto.org/download/)
-**macOS**
+<details><summary>
+ macOS
+</summary>
+<br>
+
 **1. Install Homebrew (https://brew.sh/)**
 In your macOS Terminal paste this command
 ```
@@ -14,10 +18,19 @@ and paste this command to your macOS terminal
 ```
 brew install mosquitto
 ```
-  #### Windows
+</details>
+
+<details>
+<summary>
+Windows
+</summary>
+<br>
+
 You can install mosquitto broker from their website (https://mosquitto.org/download/) or click on the latest releases for direct download
 - [mosquitto-2.0.10-install-windows-x64.exe](https://mosquitto.org/files/binary/win64/mosquitto-2.0.10-install-windows-x64.exe)
 - [mosquitto-2.0.10-install-windows-x32.exe](https://mosquitto.org/files/binary/win32/mosquitto-2.0.10-install-windows-x86.exe)
+</details>
+
 ***
 
 ## How to configure Mosquitto broker
