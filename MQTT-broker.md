@@ -1,3 +1,4 @@
+MQTT protocol enables bi-directional communication between the SmartRover emulator and the Frontend app, so that you can receive telemetry data and camera stream and send driving commands from control pad or console terminal. For the best performance, it is recommended to install a local MQTT broker on your computer and configure both emulator and the frontend to connect to "localhost". Or for more realistic experience of a "delayed" communication between the SmartRover, Mars Orbiter and the Earth, you can choose and use from numerous online MQTT brokers.
 ## How to install Mosquitto broker (https://mosquitto.org/download/)
   ### macOS
 #### 1. Install Homebrew (https://brew.sh/)
