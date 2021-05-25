@@ -44,3 +44,5 @@ MQTT protocol enables bi-directional communication between the SmartRover emulat
 
 ### Option 2. Istall Mosquitto local broker
 We have used and tested with a local installation of the open source [Mosquitto broker](https://www.mosquitto.org).
+
+[Instructions to install Mosquitto broker in Windows](/DIT112-V21/group-09/wiki/MQTT-broker#windows)
