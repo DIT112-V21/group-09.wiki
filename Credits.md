@@ -24,6 +24,7 @@
 - Course and lectures by [Dimitrios Platis](https://github.com/platisd)
 - Support from Truong Ho-Quang
 - Wiki pages of [SMCE-gd](https://github.com/ItJustWorksTM/smce-gd/wiki)
+- Old, but goldmine of useful codes [Old API documentation](https://github.com/platisd/smartcar_shield/wiki/Old-API-documentation)
 - TAs (Jacob, Krasen, Ruthger, Ryan, Hannah and Martin)
 - Fellow [group members](https://github.com/DIT112-V21/group-09#development-team)
 - Group mentoring by [Jacob](https://github.com/lakerolmaker)
