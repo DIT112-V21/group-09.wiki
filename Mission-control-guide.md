@@ -10,7 +10,7 @@ Mission Control is where you as a user can customize and build your own Mission 
 
 In the Mission Map section the missions are planned on the overhead map. The mission is to go from the Landing Site to the Target by following the route shown on the map. Below the map are options for what to display on the map.
 
-![mission](https://user-images.githubusercontent.com/81104142/119558353-94dfa080-bda1-11eb-9303-e9ca4e110f56.png)
+![map](https://user-images.githubusercontent.com/81104142/119709982-2280c600-be5e-11eb-8463-1290d2f3a69f.png)
 
 ### Options
 
@@ -48,11 +48,13 @@ To build a new mission simply follow the instructions in Mission Control part ne
 
 Missions can be saved and loaded from the database. To save a mission click the "Save mission button".
 
+![load](https://user-images.githubusercontent.com/81104142/119709933-11d05000-be5e-11eb-9ac7-cc4d39a49d62.png)
+
 ## Mission Table
 
 Customized routes can also be made with the Mission Table. 
 
-![table](https://user-images.githubusercontent.com/81104142/119553118-9b6b1980-bd9b-11eb-8895-04a59e6f5220.png)
+![mission](https://user-images.githubusercontent.com/81104142/119710021-2b719780-be5e-11eb-9576-a3da28522903.png)
 
 ### Configure your mission
 
@@ -78,8 +80,8 @@ To add more steps, click the "Add Step" button. To delete steps, simply click th
 
 When ready, these rows will be sent as a set of commands to the SmartRover. To start the mission press the "Execute Commands" button
 
-## Status Feed
+## Live Stream
 
-In the Status Feed tab the user can find the output console where messages from the SmartRover will be displayed. During the Mission this makes it possible to follow current mission progress even without video output.
+In Live Stream there is direct live stream video from the SmartRover and also an output console which displays current mission updates sent from the rover.
 
-![feed](https://user-images.githubusercontent.com/81104142/119553063-88f0e000-bd9b-11eb-8c29-7356fe97134a.png)
+![stream](https://user-images.githubusercontent.com/81104142/119710056-33c9d280-be5e-11eb-873c-fd28ccc07779.png)
