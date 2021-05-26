@@ -3,20 +3,21 @@
 Retrieve car telemetry results, feedback and data back from the emulator into database to process for the frontend.
 
 ### Summary
-It would be in vain if the data being displayed was only accessible and visible for mere seconds. How would one benefit from that unless they had photographic memory? Thankfully, that was not our target audience although we all would benefit greatly if we had that type of memory. That is why we decided to integrate a database into the design. You ask why? The answer is simply to store all the information being passed between the emulator and the user. Traceability, accessibility and controllability. All three are keywords that coin our design. To enable the user to read, modify and update data. To be able to search and sort through data efficiently so that it can be found quick and easily. 
+It would be in vain if the data being displayed was only accessible and visible for mere seconds. How would one benefit from that unless they had photographic memory? Thankfully, that was not our target audience although we all would benefit greatly if we had that type of memory. As a consequence we decided to integrate a database into the design. You may ask why? The answer is simply to store all the information being passed between the user and the emulator so that we ensure traceability, accessibility and controllability. Three keywords that coin our database design implementation. As a result enabling the user to read, modify and update data continuously. 
+
 
 ### Highlights
-- Store data from the SmartRover in real time to establish traceability and accessibility. 
+- Store data from the emulator in a database system. 
+- Displaying data from the emulator to the user on the frontend website
 - Total access to mission result database
-- Retrieving telemetry results, feedback and data is an optional activation and accessible tool for users
-- All data is stored in a safe and highly reliable manner so that protection is ensured. 
+- Make retrieving telemetry results, feedback and data an optional setting.
+- Data storage system that facilitate safe, reliable and highly accurate data handling
+
 
 ### Description
-Milestone 3 was of great importance. It was a milestone were we carefully fine tuned our functionalities. Making them more specialised. Instead of just displaying the data, we wanted to ensure and abide by the aforementioned principles of traceability, accessibility and controllability. We wanted the user to be able to trace back all their activities. When would this come in handy you may ask? Well if you have been assigned a mission task and all of a sudden you find yourself far from the madding crowd. Lost in other words. Then it might come in handy to trace back where something went awfully wrong. 
+Milestone 3 was of great importance. It was the milestone were we carefully fine tuned our functionalities. Making them more specialised. Thus placing great emphasis on design while becoming more and more customer oriented in the questions we ask ourselves and the design implementation. Looking at design through a different lens. Through the users lens. Key questions unraveled some of the core design implementation. Integrating a database in order to work with potentially large amounts of data. To make working with the data easy, reliable and ensure high accuracy. On top of that we wanted to restrict information access to the user itself, granting them the ability to sort through data and modify it. Making the process easy, fast and efficient. 
 
-Not only should the user be able to trace their activities but also have everything accessible in a database.  
-
-
+Also the design was carefully and well thought out. Everything from placements to which [international system of units](https://www.nist.gov/pml/weights-and-measures/metric-si/si-units) would be most appropriate considering the system itself but also taking into account for our target audience. A silver thread running through our work is to hand over the control to the user. Making the activation of certain functionalities optional so that the user can determine the suitability for each.
 
 
 Functional Requirements:
