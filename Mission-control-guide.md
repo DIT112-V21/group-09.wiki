@@ -44,7 +44,7 @@ To build a new mission simply follow the instructions in Mission Control part ne
 
 2. To customize the planned route simply click and drag the mid point square on the line. When editing the line, new midpoints will be added. To delete midpoints, right click on the midpoint. To restart the mission building, click the yellow box next to the drop down options. This will reset the mission building back to step 1.
 
-3. When the mission is ready to start click the "Execute Commands" Button.
+3. When the mission is ready first save the mission and then start it by clicking the "Execute Commands" Button.
 
 ### Save and Load Mission
 
