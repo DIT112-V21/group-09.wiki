@@ -11,6 +11,7 @@ Enabling communication between the SmartRover and the user was a core functional
 - Integrated camera for livestreams, snapshots and visual picture of the martian environment from the SmartRovers perspective. 
 - Real time data displayed of the SmartRovers every movement. 
 
+### Description
 Milestone 2 was were our efforts were designated to creating and establishing a communication gateway via MQTT by keeping bandwidth requirements to a minimum, reducing update rates to mere seconds, maximising bandwidth along with establishing remote sensing and control. Perfectly suitable for our project both in terms of technicality and with resembling a close to real life experience which is something that runs through our entire work. 
 
 The gateway for sending data and commands between the SmartRover and the frontend website is something which uniquely identifies our project. The design model of client/server which [MQTT](https://mqtt.org/) is based upon is well beyond suitable for our application where it allows us to utilise all of its benefits to maximise the user experience. Making our application fast, efficient and highly reliable and safe. Thus centralising all the decision making to the user. 
