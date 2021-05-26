@@ -11,6 +11,7 @@ A frontend application forms the basis for the entire project. In Milestone 1 we
 - Information is centered under categories for easy lookup. 
 - Help section always close to hands.
 
+### Description
 Milestone 1 was a crucial milestone though it would lay the foundation for the entire project and make up for a big chunk of the users experience because it's the users first encounter. So a good first impression was always in the back of our mind. It was carefully designed to provide users with a clear, interactive and entirely user-controlled frontend application that provided users with essential feedback through an aesthetic design. Therefor we focused on the core functions and distributed our resources accordingly furthermore creating a user interface that was easy, efficient and eye-pleasing. A combination like no other. 
 
 What distinguished our frontend application was the design. Not only was it clear, concise and user-controlled but in addition to that it coincides with the overall theme of the project where a martian environment was desirable. Not only did we customise the environment and the SmartRover but also with the frontend application. Where great emphasis was put on design in order to elevate the user experience and make it resemble what a real life space exploration would look like by drawing inspiration from leading experts in the field of space exploration. 
