@@ -44,9 +44,9 @@ To build a new mission simply follow the instructions in Mission Control part ne
 
 3. When the mission is ready to start click the "Execute Commands" Button.
 
-### Save Mission
+### Save and Load Mission
 
-Missions can be saved and loaded from the database. To save a mission click the "Save mission button".
+Missions can be saved and loaded from the database.
 
 ![load](https://user-images.githubusercontent.com/81104142/119709933-11d05000-be5e-11eb-9ac7-cc4d39a49d62.png)
 
