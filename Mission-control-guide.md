@@ -12,6 +12,8 @@ In the Mission Map section the missions are planned on the overhead map. The mis
 
 ![mission](https://user-images.githubusercontent.com/81104142/119558353-94dfa080-bda1-11eb-9303-e9ca4e110f56.png)
 
+### Options
+
 * Landing Site
 
 The mission starts from the Landing Site which is the red circle. The starting point can not be changed.
@@ -52,7 +54,27 @@ Customized routes can also be made with the Mission Table.
 
 ![table](https://user-images.githubusercontent.com/81104142/119553118-9b6b1980-bd9b-11eb-8895-04a59e6f5220.png)
 
-The Mission Table consists of an optional number of rows called steps. Each step will set the Heading, Speed and Distance for the SmartRover to follow. To add more steps, click the Add Step option. To delete steps, choose the steps by checking the boxes next to the step numbers and click Delete Step. Note that there is a default value for Speed. This means that a throttle value of 30 will be applied for the mission if leaving it at 0 in the table.
+### Configure your mission
+
+The Mission Table consists of an optional number of rows called steps. Each step will set the Heading, Speed and Distance for the SmartRover to follow.
+
+* Heading
+
+Heading sets the direction for the SmartRover. The value is set in degrees between 0 and 360. Default value from the Landing Point is 180.
+
+* Speed
+
+Speed sets the throttle value in percentages. Default value is 30 and the recommended value is 30 to 40 in order for the obstacle avoidance to work appropriately.
+
+* Distance
+
+The distance traveled is measured in meters. Approximations can be done using the scale from the overhead map.
+
+### Add or remove steps
+
+To add more steps, click the Add Step option. To delete steps, choose the steps by checking the boxes next to the step numbers and click Delete Step. 
+
+### Execute mission
 
 When ready, these rows will be sent as a set of commands to the SmartRover. To start the mission press the "Execute Commands" button
 
