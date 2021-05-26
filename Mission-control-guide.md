@@ -72,7 +72,7 @@ The distance traveled is measured in meters. Approximations can be done using th
 
 ### Add or remove steps
 
-To add more steps, click the Add Step option. To delete steps, choose the steps by checking the boxes next to the step numbers and click Delete Step. 
+To add more steps, click the "Add Step" button. To delete steps, simply click the red button next to the step that should be deleted. 
 
 ### Execute mission
 
