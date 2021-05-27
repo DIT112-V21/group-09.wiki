@@ -55,5 +55,4 @@ PostgreSQL is used for saving and loading data.
 
 First of, go to [the official download page.](https://www.postgresql.org/download/) 
 
-Find the setup file for Windows and download the latest version. After downloading, run the file and follow the instructions. For support goto [postgrestutorial.com](http://www.postgresqltutorial.com/install-postgresql/) or [Youtube.](https://www.youtube.com/watch?v=e1MwsT5FJRQ)
-
+Find the setup file for Windows and download the latest version. After downloading, run the file and follow the instructions. For support go to [postgressqltutorial.com](http://www.postgresqltutorial.com/install-postgresql/) or [Youtube.](https://www.youtube.com/watch?v=e1MwsT5FJRQ)
