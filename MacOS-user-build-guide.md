@@ -63,3 +63,16 @@ MQTT protocol enables bi-directional communication between the SmartRover emulat
 We have used and tested with a local installation of the open-source [Mosquitto broker](https://www.mosquitto.org).
 
 [Instructions to install Mosquitto broker in macOS](/DIT112-V21/group-09/wiki/MQTT-broker#macos)
+
+## 5. PostgreSQL
+
+PostgreSQL is used for data management.
+
+### 5.1 Install PostgreSQL
+
+Installation can be done either by the official installer or using [Homebrew](https://brew.sh/).
+
+The official installer can be found [here.](https://www.postgresql.org/download/macosx/) Further instructions for this installation are [here.](https://www.postgresqltutorial.com/install-postgresql-macos/)
+
+
+
