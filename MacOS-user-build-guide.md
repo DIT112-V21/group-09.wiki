@@ -92,7 +92,11 @@ Password:
 
 Role:
 
-### 5.3 Import packages
+### 5.3 Import SQL file
 
+First open pgAdmin.
 
+Select the database and open Query tool.
+
+In the Query tool choose "open file".
 
