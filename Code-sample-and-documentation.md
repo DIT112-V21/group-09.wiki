@@ -12,7 +12,7 @@ Creating a demo code sample for different operating systems to provide example o
 
 
 ### Description
-Having demo code sample for various operating systems that provide sketched ready to run and mission examples to execute. All written and formatted properly and correctly. All this available on the Wiki page where information is compressed and easy to navigate to. Everything is written in clear and plain language in a paint by numbers fashion. Instructions for installation, mission guidance or for install packages. You name it! Its there! 
+Having demo code sample for various operating systems that provide sketched ready to run and mission examples to execute. All written and formatted properly and correctly. All this available on the Wiki page where information is compressed and easy to navigate to. Everything is written in clear and plain language in a paint by numbers fashion. Whether its instructions for installation, mission guidance or for installing packages. You name it, its there! 
 
 Functional requirements:
 - Code sample delivered as install packages for various operating systems
