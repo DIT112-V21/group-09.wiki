@@ -76,6 +76,22 @@ Run the installer and follow the instructions. Furher support can be found [here
 
 ### 5.2 Configure settings
 
+To setup the database first start pgAdmin.
+
+In pgAdmin start a new server [with these instructions.](https://www.postgresqltutorial.com/connect-to-postgresql-database/)
+
+In the Connection tab enter the following settings:
+
+Host:
+
+Port:
+
+Username:
+
+Password:
+
+Role:
+
 ### 5.3 Import packages
 
 
