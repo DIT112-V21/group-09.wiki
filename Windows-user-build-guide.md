@@ -77,3 +77,8 @@ Role:
 
 ### 5.3 Import packages
 
+First open pgAdmin.
+
+Select the database and open Query tool.
+
+In the Query tool choose "open file".
