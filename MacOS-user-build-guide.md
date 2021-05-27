@@ -70,9 +70,9 @@ PostgreSQL is used for data management.
 
 ### 5.1 Install PostgreSQL
 
-Installation can be done either by the official installer or using [Homebrew](https://brew.sh/).
+To get the installer go to the [official download page.](https://www.postgresql.org/download/macosx/)
 
-The official installer can be found [here.](https://www.postgresql.org/download/macosx/) Further instructions for this installation are [here.](https://www.postgresqltutorial.com/install-postgresql-macos/)
+Download the installer and follow the instructions. Furher reading can be found [here.](https://www.postgresqltutorial.com/install-postgresql-macos/)
 
 
 
