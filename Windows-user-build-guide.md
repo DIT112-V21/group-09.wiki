@@ -59,7 +59,21 @@ Find the setup file for Windows and download the latest version. After downloadi
 
 ### 5.2 Configure settings
 
+To setup the database first start pgAdmin.
 
+In pgAdmin start a new server [with these instructions.](https://www.postgresqltutorial.com/connect-to-postgresql-database/)
+
+In the Connection tab enter the following settings:
+
+Host:
+
+Port:
+
+Username:
+
+Password:
+
+Role:
 
 ### 5.3 Import packages
 
