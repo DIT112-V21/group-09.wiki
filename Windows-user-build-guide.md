@@ -46,3 +46,14 @@ MQTT protocol enables bi-directional communication between the SmartRover emulat
 We have used and tested with a local installation of the open source [Mosquitto broker](https://www.mosquitto.org).
 
 [Instructions to install Mosquitto broker in Windows](/DIT112-V21/group-09/wiki/MQTT-broker#windows)
+
+##  5. PostgreSQL
+
+PostgreSQL is used for saving and loading data.
+
+### 5.1 Install PostgreSQL
+
+First of, go to [the official download page.](https://www.postgresql.org/download/) 
+
+Find the setup file for Windows and download the latest version. After downloading, run the file and follow the instructions. For support goto [postgrestutorial.com](http://www.postgresqltutorial.com/install-postgresql/) or [Youtube.](https://www.youtube.com/watch?v=e1MwsT5FJRQ)
+
