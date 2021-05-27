@@ -72,7 +72,7 @@ PostgreSQL is used for data management.
 
 To get the installer go to the [official download page.](https://www.postgresql.org/download/macosx/)
 
-Download the installer and follow the instructions. Furher reading can be found [here.](https://www.postgresqltutorial.com/install-postgresql-macos/)
+Run the installer and follow the instructions. Furher support can be found [here.](https://www.postgresqltutorial.com/install-postgresql-macos/)
 
 ### 5.2 Configure settings
 
