@@ -74,5 +74,9 @@ To get the installer go to the [official download page.](https://www.postgresql.
 
 Download the installer and follow the instructions. Furher reading can be found [here.](https://www.postgresqltutorial.com/install-postgresql-macos/)
 
+### 5.2 Configure settings
+
+### 5.3 Import packages
+
 
 
