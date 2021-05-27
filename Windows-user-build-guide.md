@@ -59,4 +59,8 @@ Find the setup file for Windows and download the latest version. After downloadi
 
 ### 5.2 Configure settings
 
+Configuration
+
 ### Import packages
+
+Import
