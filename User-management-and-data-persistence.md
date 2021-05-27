@@ -10,6 +10,10 @@ In Milestone 8 we developed a Data Base Management System intended for storing a
 - System will automatically check for duplicate usernames and validity
 
 ### Description
+Database Management Systems will help the user share data more quickly and efficiently across the platform. Making accessing data faster and more accurate. With a higher degree of precision. Features restricted to authorised users where they can add new data to the database while also updating present data and deleting data that have become obsolete. Offering a high level of flexibility for the user. 
+
+Having a local file system in place will enable initial set up information to be easily edited by users. It will allow access to single files at a time. Here the data is directly stored in a set of files that have no relation to other files. Also having remote Database Management System is used for exchanging information between client to server. Granting access to authorised personell with a high layer of security intact. 
+
 
 
 Functional requirements: 
