@@ -27,7 +27,9 @@ A martian based project would not be complete without a customised martian terra
 
 No product is perfect. If so then i would gladly take notes. To solve this we deployed a help menu in [milestone 6](/DIT112-V21/group-09/wiki/Code-sample-and-documentation) along with other useful things. Those things are code samples delivered as install packages for various operating systems. Also source code repository was made available. Not only that but also documentation that cover installation and deployment instructions for each operating systems. And best of all, the help menu is extensive. Covering a wide range of topics from any type of frontend usage to mission instructions. We've got you covered!
 
-Another important feature was in [milestone 8](/DIT112-V21/group-09/wiki/User-management-and-data-persistence) where a Database Management System was implemented for storing and retrieving the users data while having security measures intact. So that the whole process of transmitting, adding, updating and sending data is handled in a secure manner. Important when executing important missions that could safe humanity! 
+## Milestone 7
+
+Another important feature was in [milestone 7](/DIT112-V21/group-09/wiki/User-management-and-data-persistence) where a Database Management System was implemented for storing and retrieving the users data while having security measures intact. So that the whole process of transmitting, adding, updating and sending data is handled in a secure manner. Important when executing important missions that could safe humanity! 
 
 
 
