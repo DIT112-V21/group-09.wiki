@@ -16,6 +16,4 @@
   * [Emulator UI modification](/DIT112-V21/group-09/wiki/Emulator-UI-modification)
   * [Code sample and documentation](/DIT112-V21/group-09/wiki/Code-sample-and-documentation)
   * [Maintain good project management](https://github.com/DIT112-V21/group-09/wiki/Maintain-good-project-management)
-
-
-* [Credits](/DIT112-V21/group-09/wiki/Credits)
+* [CREDITS](/DIT112-V21/group-09/wiki/Credits)
