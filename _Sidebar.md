@@ -3,7 +3,7 @@
   * [MacOS user guidance](/DIT112-V21/group-09/wiki/MacOS-user-build-guide)
   * [Windows user guidance](/DIT112-V21/group-09/wiki/Windows-user-build-guide)
   * [MQTT broker](/DIT112-V21/group-09/wiki/MQTT-broker)
-* [**User manual**](/DIT112-V21/group-09/wiki/Manual-control-of-the-Rover)
+* [## User manual](/DIT112-V21/group-09/wiki/Manual-control-of-the-Rover)
   * [Manual control guide](/DIT112-V21/group-09/wiki/Manual-control-of-the-Rover)
   * [Mission control guide](/DIT112-V21/group-09/wiki/Mission-control-guide)
 * [Tech/framework used](/DIT112-V21/group-09/wiki/Technology-&-Frameworks)
