@@ -23,15 +23,15 @@ In [milestone 2](/DIT112-V21/group-09/wiki/Communicating-with-the-emulator) we f
 
 All execution starts at the frontend. So [Milestone 4](/DIT112-V21/group-09/wiki/Mission-control-frontend) was crucial in making it possible to assign the SmartRover with mission tasks. Also to construct specialized mission tasks for remote completion. Meaning autonomous. Not only that but also to create and facilitate a gateway where the user is informed of updates regarding related mission tasks. And to top of it all, with the cherry on top we implemented Livestream function which gives users the ability to activate the SmartRover's own unique camera lens. Viewing the Martian terrain from the SmartRover's camera lens. This will grant you the visual feedback you need to navigate on this shimmering planet called Mars. 
 
-## Milestone 5 - Terrain and car model modding
+## [Milestone 5 - Terrain and car model modding](https://github.com/DIT112-V21/group-09/wiki/Emulator-UI-modification#milestone-5)
 
 A martian based project would not be complete without a customised martian terrain and a 3D model vehicle. A thought hard to entertain. So we canalised our efforts in [milestone 5](/DIT112-V21/group-09/wiki/Emulator-UI-modification) into customising and fine tuning an environment that resembles the environment of planet Mars. Yes, the real one! We derived exclusive images and footages from NASA. Creating an environment unlike no other! 
 
-## Milestone 6 - Documentation and release delivery
+## [Milestone 6 - Documentation and release delivery](https://github.com/DIT112-V21/group-09/wiki/Code-sample-and-documentation#milestone-6)
 
 No product is perfect. If so then I would gladly take notes. To solve this we deployed a help menu in [Milestone 6](/DIT112-V21/group-09/wiki/Code-sample-and-documentation) along with other useful things. Those things are code samples delivered as install packages for various operating systems. Also source code repository was made available. Not only that but also documentation that cover installation and deployment instructions for each operating systems. And best of all, the help menu is extensive. Covering a wide range of topics from any type of frontend usage to mission instructions. We've got you covered!
 
-## Milestone 7 - Good project management practices
+## [Milestone 7 - Good project management practices](https://github.com/DIT112-V21/group-09/wiki/User-management-and-data-persistence#milestone-7)
 
 Vital feature of the project was [Milestone 7](/DIT112-V21/group-09/wiki/Maintain-good-project-management) - Good project management which we specifically made into must-deliver feature of this project, so that this milestone would provide quality and value throughout all other milestones. By abstracting many project management tasks as GitHub issues, this feature served as a single source of project related communication and tasks, so that team members are always aware of their assigned responsibilities and delivery timeframe.
 
