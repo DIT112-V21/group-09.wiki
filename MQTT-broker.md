@@ -19,7 +19,9 @@ and paste this command to your macOS terminal
 brew install mosquitto
 ```
 #### 3. Go to the following directory:
+```
 /usr/local/etc/mosquitto/mosquitto.conf
+```
 
  *  Rename original mosquito.conf into mosquito.conf.bak
  *  Prepare a new mosquitto.conf
