@@ -33,8 +33,9 @@ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mosquitto.plist
 ``` 
 To test the installation and ensure the server is running successfully: 
 Open a new command window and start a listener.
-```
+
 mosquitto_sub -t topic/state
+```
 ```
 
 In another window, send a message to the listener.
