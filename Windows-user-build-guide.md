@@ -65,6 +65,7 @@ In pgAdmin start a new server [with these instructions.](https://www.postgresqlt
 
 In the Connection tab enter the following settings:
 
+```
 Host:
 
 Port:
@@ -74,6 +75,7 @@ Username:
 Password:
 
 Role:
+```
 
 ### 5.3 Import packages
 
