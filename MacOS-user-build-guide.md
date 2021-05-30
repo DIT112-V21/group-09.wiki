@@ -95,7 +95,7 @@ psql postgres < path/to/smartrover_database_file.sql
 * ```postgres``` is the default database. But, you also can create a new database and call it "SmartRover" for instance. Then you can replace ```postgres``` in the above command with the name you choose. 
 
 
-### Finally: 
+### 5.3 Finally: 
 
 You can use pgAdmin to edit, query, and save your data easily.
 
