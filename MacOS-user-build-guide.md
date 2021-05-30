@@ -42,8 +42,8 @@ Once done, go to SMCE-gd emulator's [releases page](https://github.com/ItJustWor
 
 ## 2. Get terrain mod and The rover model
 
-#### 2.1 Get mod-package.zip from our [release v1.0.0](https://github.com/DIT112-V21/group-09/releases). and unzip it. 
-#### 2.2 Add the mars.pck from terain_mod to the following folder:
+##### 2.1 Get mod-package.zip from our [release v1.0.0](https://github.com/DIT112-V21/group-09/releases). and unzip it. 
+##### 2.2 Add the mars.pck from terain_mod to the following folder:
 
 ```  
 Finder> Go> press and keep option key > Library folder shows up, open it > Application Support> 
@@ -61,9 +61,6 @@ the complete path will be like the following,
 
 To install the latest version of the Smart Rover Frontend app, go on our [Releases](https://github.com/DIT112-V21/group-09/releases) page, and download the latest `.dmg`. Then open it disregarding the Gatekeeper warning, finally, drag and drop the SmartRover app into the Applications folder. If your mac still does not allow you to open the app, check the guides to [safely open apps on Mac ](https://support.apple.com/en-us/HT202491). 
 
-
-
-To get the rover model, you will need mod-package.zip from our release v1.0.0
 
 ## 4. Get Arduino Sketch File
 
