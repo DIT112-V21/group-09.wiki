@@ -33,9 +33,15 @@ Vital feature of the project was [Milestone 7](/DIT112-V21/group-09/wiki/Maintai
 
 Another important feature was in [Milestone 8](/DIT112-V21/group-09/wiki/User-management-and-data-persistence) where a Database Management System was implemented for storing and retrieving the users data while having security measures intact. So that the whole process of transmitting, adding, updating and sending data is handled in a secure manner. Important when executing important missions that could safe humanity! 
 
+## Component Diagram
 
+### Overview
 
+![overview](https://user-images.githubusercontent.com/81104142/120109863-890e2880-c16b-11eb-9d81-fbb074418962.png)
 
+### Front End App
+
+![app](https://user-images.githubusercontent.com/81104142/120109871-94f9ea80-c16b-11eb-98ee-87de98250ae5.png)
 
 
 
