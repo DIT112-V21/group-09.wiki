@@ -1,4 +1,4 @@
-## [Milestone 7](https://github.com/DIT112-V21/group-09/milestone/8)
+## [Milestone 8](https://github.com/DIT112-V21/group-09/milestone/8)
 
 ### Summary
 In Milestone 8 we developed a Data Base Management System intended for storing and retrieving the users data while having security measures intact. Storage will be ensured through a local file where it will be directly stored independent of other files and easily edited. Furthermore a remote database management system will be in place where remote connection between a database client and a database server will be maintained. Also users will be able to register new account and sign-in with their registered account where the system will check for validity. 
