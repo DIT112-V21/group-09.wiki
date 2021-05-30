@@ -38,7 +38,7 @@ A martian based project would not be complete without a customised martian terra
 
 No product is perfect. If so then I would gladly take notes. To solve this we deployed a help menu in [Milestone 6](/DIT112-V21/group-09/wiki/Code-sample-and-documentation) along with other useful things. Those things are code samples delivered as install packages for various operating systems. Also source code repository was made available. Not only that but also documentation that cover installation and deployment instructions for each operating systems. And best of all, the help menu is extensive. Covering a wide range of topics from any type of frontend usage to mission instructions. We've got you covered!
 
-## [Milestone 7 - Good project management practices](https://github.com/DIT112-V21/group-09/wiki/Maintain-good-project-management#summary)
+## [Milestone 7 - Good project management practices](https://github.com/DIT112-V21/group-09/wiki/Maintain-good-project-management#milestone-7)
 
 Vital feature of the project was [Milestone 7](/DIT112-V21/group-09/wiki/Maintain-good-project-management) - Good project management which we specifically made into must-deliver feature of this project, so that this milestone would provide quality and value throughout all other milestones. By abstracting many project management tasks as GitHub issues, this feature served as a single source of project related communication and tasks, so that team members are always aware of their assigned responsibilities and delivery timeframe.
 
