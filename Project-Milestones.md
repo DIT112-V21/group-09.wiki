@@ -1,6 +1,11 @@
-## [Component Diagrams](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#component-diagram)
-
-View the component diagrams for a graphical overview of the SmartRover system.
+* [Introduction](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#introduction)
+* [Milstone 2 - Communicating with the emulator](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#milstone-2---communicating-with-the-emulator)
+* [Milestone 3 - Telemetry feedback and camera stream](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#milestone-3---telemetry-feedback-and-camera-stream)
+* [Milestone 4 - Mission control](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#milestone-4---mission-control)
+* [Milestone 5 - Terrain and car model modding](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#milestone-5---terrain-and-car-model-modding)
+* [Milestone 6 - Documentation and release delivery](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#milestone-6---documentation-and-release-delivery)
+* [Milestone 7 - Good project management practices](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#milestone-7---good-project-management-practices)
+* [Milestone 8 - User management and data persistence](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#milestone-8---user-management-and-data-persistence)
 
 ## Introduction
 Features define a project. It gives a defined objective. A set of key characteristics. It offers uniqueness. Uniqueness that differentiates each and every product in the ever demanding marketplace. Consequently our vision for the project was to create something unique. Something that would differ our product from every other and most importantly offer tremendous value to the end user. A vision that permeated our entire project life cycle from design to implementation. From seed to fruition. 
