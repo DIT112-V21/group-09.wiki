@@ -46,7 +46,8 @@ Once done, go to SMCE-gd emulator's [releases page](https://github.com/ItJustWor
 #### 2.2 Add the mars.pck from terain_mod to the following folder:
 
 ```  
-Finder> Go> press and keep option key > Library folder shows up, open it > Application Support> find Godot> then app_userdata> SMCE> mods and put the 
+Finder> Go> press and keep option key > Library folder shows up, open it > Application Support> 
+find Godot> then app_userdata> SMCE> mods and put the 
    downloaded mars.pck inside the mod folder. 
 ```
 
