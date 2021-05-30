@@ -16,6 +16,8 @@ Features define a project. It gives a defined objective. A set of key characteri
 
 
 
+
+
 ## [Milestone 1 - Frontend app](https://github.com/DIT112-V21/group-09/wiki/Front-end-website#milestone-1)
 
 The basis for the whole project was the [frontend application](/DIT112-V21/group-09/wiki/Front-end-website). The idea in milestone 1 was to convey branding and optimise navigation in addition to retaining visitors with a unique interface. The interface was comprised of a structured, clean, well-planned site layout and on top of that impressive graphics. 
