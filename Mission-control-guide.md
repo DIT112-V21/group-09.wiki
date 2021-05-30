@@ -38,7 +38,8 @@ In the upper left corner of the map are Zoom options and the show Full-Screen op
 
 To build a new mission simply follow the instructions in Mission Control part next to the map.
 
-![execute](https://user-images.githubusercontent.com/81104142/119711832-4218ee00-be60-11eb-9d52-09469472c32b.png)
+<img width="930" alt="mission_execute" src="https://user-images.githubusercontent.com/75277107/120118170-24fa5d00-c189-11eb-9939-4695f06e77e7.PNG">
+
 
 1. First select the Mission Target from the "Select target" options. There are five different mission targets to choose from. The planned route is then shown by the line between these points.
 
