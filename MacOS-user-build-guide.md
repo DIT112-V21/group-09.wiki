@@ -88,7 +88,7 @@ and unzip the downloaded file.
 #### 5.2.3 Load the sample database:
 
 ```
-psql postgres < path/to/smartrover_database_file.sql
+psql postgres < path/to/SmartRover-sample-db.sql
 ```
 ##### Note: 
 * It is important that you have unzipped the file and also, provided the right path.
