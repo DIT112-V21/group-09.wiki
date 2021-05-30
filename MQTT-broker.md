@@ -63,14 +63,13 @@ mosquitto_pub -t topic/state -m "I am installed successfully!"
 	*  ```max_connections 99```
  #### 5.2 Stop Mosquitto broker
 
-       ```
          brew services stop mosquito
-       ```
+       
  #### 5.3 Start Mosquitto broker 
   
-      ```
+      
       mosquitto -c /usr/local/etc/mosquitto/mosquitto.conf
-      ```
+      
 
 </details>
 
