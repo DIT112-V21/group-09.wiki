@@ -45,5 +45,7 @@ Now you can easily control the Rover. Everything close to hand on a single page.
 Serial feed will display activities of the SmartRover in plain and understandable text format for the user. It will demonstrate and translate activities executed by the SmartRover and display it on the serial feed in time order for the user to see. This can include speed, acceleration, turning angle and finding mission tasks and its whereabouts. All this information will come in handy when trying to navigate to set mission tasks in addition to notifying and displaying actions performed by the SmartRover so that the user can follow up on what actions have been taken in order to evaluate the mission tasks and its progress. All in all the Serial Feed function will provide users with crucial and relevant information in simple and plain text format. Something which is of huge importance for missions on a foreign and peculiar planet like Mars. 
 
 ## Camera livestream
+The SmartRover is equipped with a multifunctional camera that can take both snapshots as well as offer livestream. The unique and inbuilt camera is synchronised with the SmartRover in order to provide figurative images and livestreams with high level of accuracy. Not only is it designed to offer the highest possible resolution in the form of images and livestreams but also to aid users in completing mission tasks and bringing the experience as close to reality as possible. 
+
 
 ![Screenshot 2021-05-30 at 20 36 32](https://user-images.githubusercontent.com/69873607/120116141-eebbde00-c186-11eb-86d7-fc7a7a62d5bd.png)
