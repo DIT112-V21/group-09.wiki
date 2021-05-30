@@ -37,7 +37,7 @@ Now you can easily control the Rover. Everything close to hand on a single page.
 ## Terminal console
 
 - Commands - The SmartRover is programmed to respond to different ascribed commands. Each with a set of instructions that the SmartRover is able to complete and follow through with. With respect to the circumstances and the complexity of the game. //List of commands for user
-- How to drive - The SmartRover was designed and equipped with a Control Panel that resembles that of a real car. Only difference is that the SmartRover is monitored remotely. Meaning that it communicates with the user by reeling data through a server called the Broker(MQTT). By pressing a button or writing an ascribed command for the SmartRover the user will be able to steer the SmartRover and exercise full control over its entirety. From the direction, acceleration, speed to turning angle or heading. All this information can be retrieved in the Mission Control page of the SmartRover. //Screenshots with text under
+- How to drive - The SmartRover was designed and equipped with a Control Panel that resembles that of a real car. Only difference is that the SmartRover is monitored remotely. Meaning that it communicates with the user by reeling data through a server called the Broker(MQTT). By pressing a button or writing an ascribed command for the SmartRover the user will be able to steer the SmartRover and exercise full control over its entirety. From the direction, acceleration, speed to turning angle or heading. All this information can be retrieved in the Mission Control page of the SmartRover
 - Ask date and time
 - More stuff
 
