@@ -26,8 +26,8 @@ Once done, go to SMCE-gd emulator's [releases page](https://github.com/ItJustWor
 
 ### Step 1.4: Get terrain mod and The rover model
 
-#### 1.4.1 Get mod-package.zip from our [release v1.0.0](https://github.com/DIT112-V21/group-09/releases). and unzip it. 
-#### 1.4.2 Add the mars.pck from terain_mod to the following path:
+##### 1.4.1 Get mod-package.zip from our [release v1.0.0](https://github.com/DIT112-V21/group-09/releases). and unzip it. 
+##### 1.4.2 Add the mars.pck from terain_mod to the following path:
 
 ```  
 C:\Users\something\AppData\Roaming\Godot\app_userdata\SMCE\mods
