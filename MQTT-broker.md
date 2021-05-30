@@ -18,7 +18,35 @@ and paste this command to your macOS terminal
 ```
 brew install mosquitto
 ```
-#### 3. Go to the following directory:
+the install script finishes with the guides on how to get started. 
+#### 3. run the following command
+
+```
+ln -sfv /usr/local/opt/mosquitto/*.plist ~/Library/LaunchAgents
+```
+#### 4. To restart and save, run the command:
+
+```
+launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mosquitto.plist
+```
+
+``` 
+To test the installation and ensure the server is running successfully: 
+Open a new command window and start a listener.
+```
+mosquitto_sub -t topic/state
+```
+
+In another window, send a message to the listener.
+
+mosquitto_pub -t topic/state -m "I am installed successfully!"
+
+``` 
+
+
+#### 5. Finally:
+
+ #### 5.1 Go to the following directory:
 ```
 /usr/local/etc/mosquitto/mosquitto.conf
 ```
@@ -30,13 +58,15 @@ brew install mosquitto
           
            allow_anonymous = true
            
+           this allows you to create a server with any user name. 
+           
 	*  ```max_connections 99```
- *  Stop Mosquitto broker
+ #### 5.2 Stop Mosquitto broker
 
        ```
          brew services stop mosquito
        ```
-*  Start Mosquitto broker 
+ #### 5.3 Start Mosquitto broker 
   
       ```
       mosquitto -c /usr/local/etc/mosquitto/mosquitto.conf
