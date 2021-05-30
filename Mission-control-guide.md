@@ -1,14 +1,14 @@
 ## Mission control
 
-How to accomplish a mission
+In this page you can find information about how to accomplish a mission. 
 
 ## Introduction
 
-Mission Control is where you as a user can customize and build your own Mission by setting a specific route for the SmartRover to follow. There are two ways to do this. First you can use the Mission Map which present an overview Map and secondly the Mission Table where you can send a chain of commands to the SmartRover.
+Mission Control is where you as a user can customize and build your own Mission by setting a specific route for the SmartRover to follow. There are two ways to do this. First, you can use the Mission Map which presents an overview Map, and secondly the Mission Table where you can send a chain of commands to the SmartRover.
 
 ## Mission Map
 
-In the Mission Map section the missions are planned on the overhead map. The mission is to go from the Landing Site to the Target by following the route shown on the map. Below the map are options for what to display on the map.
+In the Mission Map section, the missions are planned on the overhead map. The mission is to go from the Landing Site to the Target by following the route shown on the map. Below the map are options for what to display on the map.
 
 ![map](https://user-images.githubusercontent.com/81104142/119709982-2280c600-be5e-11eb-8463-1290d2f3a69f.png)
 
@@ -16,7 +16,7 @@ In the Mission Map section the missions are planned on the overhead map. The mis
 
 * Landing Site
 
-The mission starts from the Landing Site which is the red circle. The starting point can not be changed.
+The mission starts from the Landing Site which is the red circle. The starting point can not be changed (make sure not to change the starting point!!).
 
 * Mission Target
 
@@ -32,7 +32,7 @@ Suggested routes are shown by the lines from the Starting Site to each Target. T
 
 * Zoom
 
-In the upper left corner of the map are Zoom options and the show Full Screen option.
+In the upper left corner of the map are Zoom options and the show Full-Screen option.
 
 ### Build a mission
 
@@ -42,7 +42,7 @@ To build a new mission simply follow the instructions in Mission Control part ne
 
 1. First select the Mission Target from the "Select target" options. There are five different mission targets to choose from. The planned route is then shown by the line between these points.
 
-2. To customize the planned route simply click and drag the mid point square on the line. When editing the line, new midpoints will be added. To delete midpoints, right click on the midpoint. To restart the mission building, click the yellow box next to the drop down options. This will reset the mission building back to step 1.
+2. To customize the planned route simply click and drag the midpoint square on the line. When editing the line, new midpoints will be added. To delete midpoints, right-click on the midpoint. To restart the mission building, click the yellow box next to the drop-down options. This will reset the mission building back to step 1.
 
 3. When the mission is ready first save the mission and then start it by clicking the "Execute Commands" Button.
 
@@ -60,7 +60,7 @@ Customized routes can also be made with the Mission Table.
 
 ### Configure your mission
 
-The Mission Table consists of an optional number of rows called steps. Each step will set the Heading, Speed and Distance for the SmartRover to follow.
+The Mission Table consists of an optional number of rows called steps. Each step will set the Heading, Speed, and Distance for the SmartRover to follow.
 
 * Heading
 
@@ -68,7 +68,7 @@ Heading sets the direction for the SmartRover. The value is set in degrees betwe
 
 * Speed
 
-Speed sets the throttle value in percentages. Default value is 30 and the recommended value is 30 to 40 in order for the obstacle avoidance to work appropriately.
+Speed sets the throttle value in percentages. The default value is 30 and the recommended value is 30 to 40 in order for the obstacle avoidance to work appropriately.
 
 * Distance
 
@@ -84,6 +84,6 @@ When ready, these rows will be sent as a set of commands to the SmartRover. To s
 
 ## Live Stream
 
-In Live Stream there is direct live stream video from the SmartRover and also an output console which displays current mission updates sent from the rover.
+In Live Stream, there is direct live stream video from the SmartRover and also an output console that displays current mission updates sent from the rover.
 
 ![stream](https://user-images.githubusercontent.com/81104142/119710056-33c9d280-be5e-11eb-873c-fd28ccc07779.png)
