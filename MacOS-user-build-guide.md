@@ -101,7 +101,7 @@ You can use pgAdmin to edit, query, and save your data easily.
 
 In pgAdmin start a new server [with these instructions.](https://www.postgresqltutorial.com/connect-to-postgresql-database/)
 
-In the Connection tab, enter the following settings to connect to the local server initialized by Postgresapp. :
+In the Connection tab, enter the following settings to connect to the local server initialized by Postgresapp:
 
 ```
 Host:
