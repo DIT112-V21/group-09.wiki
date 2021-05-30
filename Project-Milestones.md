@@ -1,6 +1,6 @@
 * [Introduction](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#introduction)
 * [Milestone 1 - Front end website](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#milestone-1---front-end-website)
-* [Milestone 2 - Communicating with the emulator](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#milstone-2---communicating-with-the-emulator)
+* [Milestone 2 - Communication to SMCE](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#milstone-2---communicating-with-the-emulator)
 * [Milestone 3 - Telemetry feedback and camera stream](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#milestone-3---telemetry-feedback-and-camera-stream)
 * [Milestone 4 - Mission control](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#milestone-4---mission-control)
 * [Milestone 5 - Terrain and car model modding](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#milestone-5---terrain-and-car-model-modding)
@@ -18,7 +18,7 @@ Features define a project. It gives a defined objective. A set of key characteri
 The basis for the whole project was the [frontend application](/DIT112-V21/group-09/wiki/Front-end-website). The idea in milestone 1 was to convey branding and optimise navigation in addition to retaining visitors with a unique interface. The interface was comprised of a structured, clean, well-planned site layout and on top of that impressive graphics. 
 
 
-## [Milstone 2 - Communicating with the emulator](https://github.com/DIT112-V21/group-09/wiki/Communicating-with-the-emulator#milestone-2)
+## [Milstone 2 - Communication to SMCE](https://github.com/DIT112-V21/group-09/wiki/Communicating-with-the-emulator#milestone-2)
 
 In [milestone 2](/DIT112-V21/group-09/wiki/Communicating-with-the-emulator) we focused our efforts on connecting and establishing a communication gateway through MQTT connection in order to keep bandwidth requirement to minimum, reducing update rates to mere seconds while also maximising bandwidth and establishing remote sensing and control. This so that the user can get continuous and relevant updates in real time from the SmartRovers activities to increase the sense of control in an unpredictable environment like Mars.  
 
