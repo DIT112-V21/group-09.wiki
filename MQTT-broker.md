@@ -25,9 +25,9 @@ brew install mosquitto
  *  Prepare a new mosquitto.conf
 	* find the line ```allow_anonymous``` and set it to ```true```: 
 
-           ```
+          
            allow_anonymous = true
-           ```
+           
 	*  ```max_connections 99```
  *  Stop Mosquitto broker
 
