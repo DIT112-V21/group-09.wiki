@@ -72,6 +72,12 @@ mosquitto_pub -t topic/state -m "I am installed successfully!"
       mosquitto -c /usr/local/etc/mosquitto/mosquitto.conf
       
 
+ #### 6. Optional: 
+    to have a structured overview of MQTT topics install [MQTT explorer](http://mqtt-explorer.com/)
+
+    (you can definitely work without this).
+   
+
 </details>
 
 <details>
