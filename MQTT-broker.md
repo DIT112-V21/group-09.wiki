@@ -36,8 +36,11 @@ brew install mosquitto
        ```
          brew services stop mosquito
        ```
-
-
+*  Start Mosquitto broker 
+  
+      ```
+      mosquitto -c /usr/local/etc/mosquitto/mosquitto.conf
+      ```
 
 </details>
 
