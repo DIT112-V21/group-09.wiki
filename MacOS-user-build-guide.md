@@ -72,15 +72,36 @@ PostgreSQL is used for data management.
 
 To get the installer go to the [official download page.](https://www.postgresql.org/download/macosx/)
 
-Run the installer and follow the instructions. Furher support can be found [here.](https://www.postgresqltutorial.com/install-postgresql-macos/)
+Run the installer and follow the instructions. Further support can be found [here.](https://www.postgresqltutorial.com/install-postgresql-macos/)
 
 ### 5.2 Configure settings
+#### To setup the database:
+#### 5.2.1 Run the following command to Configure the $PATH variable 
 
-To setup the database first start pgAdmin.
+```
+sudo mkdir -p /etc/paths.d && echo /Applications/Postgres.app/Contents/Versions/latest/bin | sudo tee /etc/paths.d/postgresapp
+```
+
+#### 5.2.2 Download the Sample Database from [here](https://github.com/DIT112-V21/group-09/releases/tag/v0.5.0).
+and unzip the downloaded file. 
+
+#### 5.2.3 Load the sample database:
+
+```
+psql postgres < path/to/smartrover_database_file.sql
+```
+##### Note: 
+* It is important that you have unzipped the file and also, provided the right path.
+* ```postgres``` is the default database. But, you also can create a new database and call it "SmartRover" for instance. Then you can replace ```postgres``` in the above command with the name you choose. 
+
+
+### Finally: 
+
+You can use pgAdmin to edit, query, and save your data easily.
 
 In pgAdmin start a new server [with these instructions.](https://www.postgresqltutorial.com/connect-to-postgresql-database/)
 
-In the Connection tab enter the following settings:
+In the Connection tab, enter the following settings to connect to the local server initialized by Postgresapp. :
 
 ```
 Host:
@@ -94,11 +115,4 @@ Password:
 Role:
 ```
 
-### 5.3 Import SQL file
-
-First open pgAdmin.
-
-Select the database and open Query tool.
-
-In the Query tool choose "open file".
 
