@@ -42,9 +42,19 @@ Once done, go to SMCE-gd emulator's [releases page](https://github.com/ItJustWor
 
 ## 2. Get terrain mod and The rover model
 
-   * The rover model: To get the rover model, you will need mod-package.zip from our [release v1.0.0](https://github.com/DIT112-V21/group-09/releases).
+#### 2.1 Get mod-package.zip from our [release v1.0.0](https://github.com/DIT112-V21/group-09/releases). and unzip it. 
+#### 2.2 Add the mars.pck from terain_mod to the following folder:
 
+```  
+Finder> Go> press and keep option key > Library folder shows up, open it > Application Support> find Godot> then app_userdata> SMCE> mods and put the 
+   downloaded mars.pck inside the mod folder. 
+```
 
+the complete path will be like the following, 
+
+```
+   /Users/something/Library/Application\ Support/Godot/app_userdata/SMCE/mods/mars.pck
+```
 
 ## 3. Install Smart Rover Front End App
 
