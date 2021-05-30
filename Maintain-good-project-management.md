@@ -1,7 +1,7 @@
+## [Milestone 7](https://github.com/DIT112-V21/group-09/milestone/7)
+
 ## Summary
 Projects are inherently chaotic and the list of causing variables could be endless. Ranging from scheduling, delays or exceeding costs. It is therefore a prerequisite to be able to adapt to an unpredictable environment in order to overcome challenges while still exceeding expectations. This milestone was of utmost importance because it dictated our way of work. We adopted a mindset which permeated and left a mark on not only our product but also for the project as a whole. Certain success factors and ways of thinking enabled us to optimise our results and improve the probability of success greatly. 
-
-## [Milestone 7](https://github.com/DIT112-V21/group-09/milestone/7)
 
 ## Success factors for our product
 - Continuous integration and improvement from start to finish
