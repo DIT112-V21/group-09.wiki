@@ -40,19 +40,28 @@ Note: The software is no longer available for macOS Catalina or earlier. So you 
 ### Step 1.4: Install SMCE-Godot
 Once done, go to SMCE-gd emulator's [releases page](https://github.com/ItJustWorksTM/smce-gd/releases), and download the latest `.dmg` installer. Run it, disregarding the security warning, and drag and drop the SMCE-Godot app into the Applications folder. 
 
-## 2. Install Smart Rover Front End App
+## 2. Get terrain mod and The rover model
 
-To install the latest version of Smart Rover Frontend app, go on our [Releases](https://github.com/DIT112-V21/group-09/releases) page, and download the latest `.dmg`. Then open it disregarding the Gatekeeper warning, finally, drag and drop the SmartRover app into the Applications folder. If your mac still does not allow you to open the app, check the guides to [safely open apps on Mac ](https://support.apple.com/en-us/HT202491). 
+   * The rover model: To get the rover model, you will need mod-package.zip from our [release v1.0.0](https://github.com/DIT112-V21/group-09/releases).
 
 
-## 3. Get Arduino Sketch File
+
+## 3. Install Smart Rover Front End App
+
+To install the latest version of the Smart Rover Frontend app, go on our [Releases](https://github.com/DIT112-V21/group-09/releases) page, and download the latest `.dmg`. Then open it disregarding the Gatekeeper warning, finally, drag and drop the SmartRover app into the Applications folder. If your mac still does not allow you to open the app, check the guides to [safely open apps on Mac ](https://support.apple.com/en-us/HT202491). 
+
+
+
+To get the rover model, you will need mod-package.zip from our release v1.0.0
+
+## 4. Get Arduino Sketch File
 
 To get the latest version of the SmartRover sketch to run on the SMCE-gd, please visit our [Releases](https://github.com/DIT112-V21/group-09/releases) page. Arduino sketch will be listed as one of the release assets and named like "SmartRover_vx.x.x-sketch.zip" with reference to the current release version.
 After you download and save the zip file into your computer, please extract it so that you have the "SmartRover/SmartRover.ino" structure intact. 
 
 From the SMCE-gd emulator, you can navigate the above folder you have extracted and select ino sketch file to compile. That's it.
 
-## 4. Install MQTT
+## 5. Install MQTT
 
 MQTT protocol enables bi-directional communication between the SmartRover emulator and the Frontend app so that you can receive telemetry data and camera stream and send driving commands from the control pad or console terminal. For the best performance, it is recommended to install a local MQTT broker on your computer and configure both the emulator and the frontend to connect to "localhost". Or for a more realistic experience of a "delayed" communication between the SmartRover, Mars Orbiter, and the Earth, you can choose and use from numerous online MQTT brokers.
 
@@ -64,28 +73,28 @@ We have used and tested with a local installation of the open-source [Mosquitto 
 
 [Instructions to install Mosquitto broker in macOS](/DIT112-V21/group-09/wiki/MQTT-broker#macos)
 
-## 5. PostgreSQL
+## 6. PostgreSQL
 
 PostgreSQL is used for data management.
 
-### 5.1 Install PostgreSQL
+### 6.1 Install PostgreSQL
 
 To get the installer go to the [official download page.](https://www.postgresql.org/download/macosx/)
 
 Run the installer and follow the instructions. Further support can be found [here.](https://www.postgresqltutorial.com/install-postgresql-macos/)
 
-### 5.2 Configure settings
+### 6.2 Configure settings
 #### To setup the database:
-#### 5.2.1 Run the following command to Configure the $PATH variable 
+#### 6.2.1 Run the following command to Configure the $PATH variable 
 
 ```
 sudo mkdir -p /etc/paths.d && echo /Applications/Postgres.app/Contents/Versions/latest/bin | sudo tee /etc/paths.d/postgresapp
 ```
 
-#### 5.2.2 Download the Sample Database from [here](https://github.com/DIT112-V21/group-09/releases/tag/v0.5.0).
+#### 6.2.2 Download the Sample Database from [here](https://github.com/DIT112-V21/group-09/releases/tag/v0.5.0).
 and unzip the downloaded file. 
 
-#### 5.2.3 Load the sample database:
+#### 6.2.3 Load the sample database:
 
 ```
 psql postgres < path/to/SmartRover-sample-db.sql
@@ -95,7 +104,7 @@ psql postgres < path/to/SmartRover-sample-db.sql
 * ```postgres``` is the default database. But, you also can create a new database and call it "SmartRover" for instance. Then you can replace ```postgres``` in the above command with the name you choose. 
 
 
-### 5.3 Finally: 
+### 7. Finally: 
 
 You can use pgAdmin to edit, query, and save your data easily.
 
