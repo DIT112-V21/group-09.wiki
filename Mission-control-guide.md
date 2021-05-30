@@ -87,4 +87,4 @@ When ready, these rows will be sent as a set of commands to the SmartRover. To s
 
 In Live Stream, there is direct live stream video from the SmartRover and also an output console that displays current mission updates sent from the rover.
 
-![stream](https://user-images.githubusercontent.com/81104142/119710056-33c9d280-be5e-11eb-873c-fd28ccc07779.png)
+<img width="946" alt="mission live" src="https://user-images.githubusercontent.com/75277107/120118290-a225d200-c189-11eb-945d-8d76eb7b1d32.PNG">
