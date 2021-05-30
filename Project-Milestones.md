@@ -5,7 +5,7 @@
 * [Milestone 4 - Mission control](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#milestone-4---mission-control)
 * [Milestone 5 - Terrain and car model modding](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#milestone-5---terrain-and-car-model-modding)
 * [Milestone 6 - Documentation and release delivery](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#milestone-6---documentation-and-release-delivery)
-* [Milestone 7 - Good project management practices](https://github.com/DIT112-V21/group-09/wiki/Maintain-good-project-management#milestone-7)
+* [Milestone 7 - Good project management practices](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#milestone-7---good-project-management-practices)
 * [Milestone 8 - User management and data persistence](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#milestone-8---user-management-and-data-persistence)
 * [Component Diagram](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#component-diagram)
 
