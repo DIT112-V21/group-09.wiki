@@ -42,7 +42,7 @@ No product is perfect. If so then I would gladly take notes. To solve this we de
 
 Vital feature of the project was [Milestone 7](/DIT112-V21/group-09/wiki/Maintain-good-project-management) - Good project management which we specifically made into must-deliver feature of this project, so that this milestone would provide quality and value throughout all other milestones. By abstracting many project management tasks as GitHub issues, this feature served as a single source of project related communication and tasks, so that team members are always aware of their assigned responsibilities and delivery timeframe.
 
-## [Milestone 8 - User management and data persistence](https://github.com/DIT112-V21/group-09/wiki/User-management-and-data-persistence#milestone-7)
+## [Milestone 8 - User management and data persistence](https://github.com/DIT112-V21/group-09/wiki/User-management-and-data-persistence#milestone-8)
 
 Another important feature was in [Milestone 8](/DIT112-V21/group-09/wiki/User-management-and-data-persistence) where a Database Management System was implemented for storing and retrieving the users data while having security measures intact. So that the whole process of transmitting, adding, updating and sending data is handled in a secure manner. Important when executing important missions that could safe humanity! 
 
