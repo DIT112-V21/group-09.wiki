@@ -5,19 +5,21 @@ View the component diagrams for a graphical overview of the SmartRover system.
 ## Introduction
 Features define a project. It gives a defined objective. A set of key characteristics. It offers uniqueness. Uniqueness that differentiates each and every product in the ever demanding marketplace. Consequently our vision for the project was to create something unique. Something that would differ our product from every other and most importantly offer tremendous value to the end user. A vision that permeated our entire project life cycle from design to implementation. From seed to fruition. 
 
-## Milestone 1 - Frontend app
+
+## [Milestone 1 - Front end website](https://github.com/DIT112-V21/group-09/wiki/Front-end-website#milestone-1)
 
 The basis for the whole project was the [frontend application](/DIT112-V21/group-09/wiki/Front-end-website). The idea in milestone 1 was to convey branding and optimise navigation in addition to retaining visitors with a unique interface. The interface was comprised of a structured, clean, well-planned site layout and on top of that impressive graphics. 
 
-## Milestone 2 - Communication to SMCE
+
+## [Milstone 2 - Communicating with the emulator](https://github.com/DIT112-V21/group-09/wiki/Communicating-with-the-emulator#milestone-2)
 
 In [milestone 2](/DIT112-V21/group-09/wiki/Communicating-with-the-emulator) we focused our efforts on connecting and establishing a communication gateway through MQTT connection in order to keep bandwidth requirement to minimum, reducing update rates to mere seconds while also maximising bandwidth and establishing remote sensing and control. This so that the user can get continuous and relevant updates in real time from the SmartRovers activities to increase the sense of control in an unpredictable environment like Mars.  
 
-## Milestone 3 - Telemetry feedback and camera stream
+## [Milestone 3 - Telemetry feedback and camera stream](https://github.com/DIT112-V21/group-09/wiki/Retrieve-emulator-feedback#milestone-3)
 
 [Milestone 3](/DIT112-V21/group-09/wiki/Retrieve-emulator-feedback) was comprised of integrating a telemetry feedback into the mix. Why? Well, having data displayed for mere seconds then disappearing into the universe without a single leaving a single trace behind is not beneficial to say the least. Here a feedback would come in handy by storing data from the emulator in a sophisticated and multifunctional database system. This will grant users with a fast, reliable and highly accurate access to information that has been transmitted without any spillage along the way. Ensuring and facilitating reliable transmission so that the user is up to date with what is happening and has total control over the SmartRover and the environment. A necessity on planet Mars!
 
-## Milestone 4 - Mission control
+## [Milestone 4 - Mission control](https://github.com/DIT112-V21/group-09/wiki/Mission-control-frontend#milestone-4)
 
 All execution starts at the frontend. So [Milestone 4](/DIT112-V21/group-09/wiki/Mission-control-frontend) was crucial in making it possible to assign the SmartRover with mission tasks. Also to construct specialized mission tasks for remote completion. Meaning autonomous. Not only that but also to create and facilitate a gateway where the user is informed of updates regarding related mission tasks. And to top of it all, with the cherry on top we implemented Livestream function which gives users the ability to activate the SmartRover's own unique camera lens. Viewing the Martian terrain from the SmartRover's camera lens. This will grant you the visual feedback you need to navigate on this shimmering planet called Mars. 
 
