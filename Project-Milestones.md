@@ -1,5 +1,6 @@
 * [Introduction](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#introduction)
-* [Milstone 2 - Communicating with the emulator](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#milstone-2---communicating-with-the-emulator)
+* [Milestone 1 - Front end website](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#milestone-1---front-end-website)
+* [Milestone 2 - Communicating with the emulator](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#milstone-2---communicating-with-the-emulator)
 * [Milestone 3 - Telemetry feedback and camera stream](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#milestone-3---telemetry-feedback-and-camera-stream)
 * [Milestone 4 - Mission control](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#milestone-4---mission-control)
 * [Milestone 5 - Terrain and car model modding](https://github.com/DIT112-V21/group-09/wiki/Project-Milestones#milestone-5---terrain-and-car-model-modding)
