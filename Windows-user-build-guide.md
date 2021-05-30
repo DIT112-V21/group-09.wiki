@@ -23,6 +23,10 @@ choco install visualstudio2019buildtools -y --package-parameters "--add Microsof
 
 ### Step 1.3: Install SMCE-Godot
 Once done, go to SMCE-gd emulator's [releases page](https://github.com/ItJustWorksTM/smce-gd/releases), and download the latest `.msi` installer. Run it, disregarding SmartScreen security warning (see [this picture](https://openmindsoftware.org/wp-content/uploads/smartscreen-1024x484.png) if you do not know how to ignore SmartScreen once).
+### Step 1.4: Get terrain mod and The rover model
+
+   * The rover model: To get the rover model, you will need mod-package.zip from our [release v1.0.0](https://github.com/DIT112-V21/group-09/releases).
+
 
 ## 2. Install Smart Rover Front End App
 
